@@ -421,6 +421,8 @@ def main(argv=None):
         (a.run if a.command else cmd_start)(a)
     except (KeyboardInterrupt, EOFError):
         sys.exit("\nStopped.")
+    except BrokenPipeError:  # the output was cut, for example by `| head`
+        os._exit(0)
 
 
 if __name__ == "__main__":
