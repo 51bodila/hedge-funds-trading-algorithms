@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hedge-funds-trading-algorithms"
+version = "1.0.0"
+description = "252 trading algorithms: 101 hedge fund formulas as code and 151 strategies in plain words"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24", "pandas>=2.1"]
+
+[project.optional-dependencies]
+stocks = ["yfinance"]
+dev = ["pytest"]
+
+[tool.setuptools]
+packages = ["algos"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]

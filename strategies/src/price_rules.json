@@ -1,0 +1,482 @@
+[
+ {
+  "id": "3.1",
+  "name": "Price momentum",
+  "market": "Stocks",
+  "how": "Rank stocks by their return over the past 12 months, skipping the latest month. Buy the top 10% and bet against the bottom 10%.",
+  "wins": "It makes money when past winners keep beating past losers.",
+  "loses": "It loses when the market turns sharply and old losers jump.",
+  "data": "daily prices",
+  "code": "momentum"
+ },
+ {
+  "id": "3.2",
+  "name": "Earnings momentum",
+  "market": "Stocks",
+  "how": "Compare the latest quarterly profit per share with the one a year ago, divided by its usual variation over 8 quarters. Buy the top 10% and sell the bottom 10%.",
+  "wins": "It makes money when prices react slowly to surprising profits.",
+  "loses": "It loses when the surprise is already in the price.",
+  "data": "quarterly earnings per share",
+  "code": null
+ },
+ {
+  "id": "3.3",
+  "name": "Value",
+  "market": "Stocks",
+  "how": "Divide each company's book value (assets minus debts) by its market value. Buy the 10% that look cheapest and bet against the 10% that look most expensive.",
+  "wins": "It makes money when cheap companies recover toward a normal price.",
+  "loses": "It loses when cheap companies stay cheap or fail.",
+  "data": "book value and prices",
+  "code": null
+ },
+ {
+  "id": "3.4",
+  "name": "Low volatility",
+  "market": "Stocks",
+  "how": "Measure how much each stock moved per day over the last 6 to 12 months. Buy the calmest 10% and bet against the jumpiest 10%.",
+  "wins": "It makes money when calm stocks do better than jumpy ones.",
+  "loses": "It loses in fast rallies led by risky stocks.",
+  "data": "daily prices",
+  "code": "low_volatility"
+ },
+ {
+  "id": "3.5",
+  "name": "Implied volatility change",
+  "market": "Stocks",
+  "how": "See how expected price swings in options changed last month. Buy stocks where they rose most in calls (bets on a rise), and sell where they rose most in puts (bets on a fall).",
+  "wins": "It makes money when option traders know something before stock traders.",
+  "loses": "It loses when the option move was only noise or hedging.",
+  "data": "option prices",
+  "code": null
+ },
+ {
+  "id": "3.6",
+  "name": "Multifactor portfolio",
+  "market": "Stocks",
+  "how": "Score every stock on several measures, such as value and momentum, and average the ranks. Buy the best scores and sell the worst.",
+  "wins": "It makes money when one measure works while another one rests.",
+  "loses": "It loses when all the measures fail at the same time.",
+  "data": "prices and book value",
+  "code": null
+ },
+ {
+  "id": "3.7",
+  "name": "Residual momentum",
+  "market": "Stocks",
+  "how": "Remove the part of each stock's return that comes from the market, company size and value, using 36 months. Rank what is left over 12 months, skipping the latest month.",
+  "wins": "It makes money when company-specific strength continues.",
+  "loses": "It loses when that strength was luck and fades.",
+  "data": "monthly returns and factor returns",
+  "code": null
+ },
+ {
+  "id": "3.8",
+  "name": "Pairs trading",
+  "market": "Stocks",
+  "how": "Find two stocks that usually move together. When one runs ahead of the other, sell the leader and buy the laggard for the same amount of dollars.",
+  "wins": "It makes money when the gap between the two closes.",
+  "loses": "It loses when the gap keeps growing for a real reason.",
+  "data": "daily prices",
+  "code": "pairs_trading"
+ },
+ {
+  "id": "3.9",
+  "name": "Mean reversion in one group",
+  "market": "Stocks",
+  "how": "Take a group of similar stocks and compute the average recent return. Buy those below the average and sell those above it, with more money on bigger gaps.",
+  "wins": "It makes money when stocks return to the group average.",
+  "loses": "It loses when the leaders keep leading.",
+  "data": "daily prices",
+  "code": "mean_reversion"
+ },
+ {
+  "id": "3.9.1",
+  "name": "Mean reversion in several groups",
+  "market": "Stocks",
+  "how": "Split stocks into sectors. Inside each sector, buy the stocks that fell behind the sector average and sell the ones that ran ahead.",
+  "wins": "It makes money when stocks return to their sector average.",
+  "loses": "It loses when news about one company changes its price for good.",
+  "data": "daily prices and sectors",
+  "code": "mean_reversion_cluster"
+ },
+ {
+  "id": "3.10",
+  "name": "Mean reversion with weighted regression",
+  "market": "Stocks",
+  "how": "Remove sector and other shared risks from recent returns with a regression (a line fit) that trusts calm stocks more. Buy what fell too much and sell what rose too much.",
+  "wins": "It makes money when unexplained moves are undone.",
+  "loses": "It loses when the unexplained move was real news.",
+  "data": "daily prices, sectors and risk factors",
+  "code": null
+ },
+ {
+  "id": "3.11",
+  "name": "Single moving average",
+  "market": "Stocks",
+  "how": "Compute the average price of the last days. Hold the stock while its price is above that average, and sell or bet against it while the price is below.",
+  "wins": "It makes money in long, steady trends.",
+  "loses": "It loses when the price crosses its average back and forth.",
+  "data": "daily prices",
+  "code": "single_moving_average"
+ },
+ {
+  "id": "3.12",
+  "name": "Two moving averages",
+  "market": "Stocks",
+  "how": "Compare the average price of the last 10 days with that of the last 30 days. Buy when the short average is above the long one, and sell when it is below.",
+  "wins": "It makes money when a trend lasts for weeks.",
+  "loses": "It loses in sideways markets with many false crossings.",
+  "data": "daily prices",
+  "code": "two_moving_averages"
+ },
+ {
+  "id": "3.13",
+  "name": "Three moving averages",
+  "market": "Stocks",
+  "how": "Use averages of 3, 10 and 21 days. Buy when 3 is above 10 and 10 is above 21. Leave when the 3-day average falls to the 10-day one. Mirror this for falls.",
+  "wins": "It makes money in clear trends and skips some false signals.",
+  "loses": "It loses when it enters late and the trend ends.",
+  "data": "daily prices",
+  "code": "three_moving_averages"
+ },
+ {
+  "id": "3.14",
+  "name": "Support and resistance",
+  "market": "Stocks",
+  "how": "Average yesterday's high, low and close to get a center. Buy above the center and take profit at the upper level. Sell below it and take profit at the lower level.",
+  "wins": "It makes money when the price travels from the center to a level.",
+  "loses": "It loses when the price keeps swinging around the center.",
+  "data": "daily prices",
+  "code": "support_resistance"
+ },
+ {
+  "id": "3.15",
+  "name": "Channel",
+  "market": "Stocks",
+  "how": "Mark the highest and lowest price of the last days. Buy when the price touches the lowest, and sell when it touches the highest.",
+  "wins": "It makes money while the price bounces inside a range.",
+  "loses": "It loses when the price breaks out and keeps going.",
+  "data": "daily prices",
+  "code": "channel"
+ },
+ {
+  "id": "3.16",
+  "name": "Merger arbitrage",
+  "market": "Stocks",
+  "how": "After a takeover is announced, buy the company being bought. If payment is in shares, also bet against the buyer's shares in the agreed ratio.",
+  "wins": "It makes money when the deal closes as announced.",
+  "loses": "It loses, often a lot, when the deal falls apart.",
+  "data": "merger news and prices",
+  "code": null
+ },
+ {
+  "id": "3.17",
+  "name": "Nearest neighbors",
+  "market": "Stocks",
+  "how": "Find the past days whose price and volume looked most like today, and average what the stock did next. Buy if that average is clearly positive, and sell if clearly negative.",
+  "wins": "It makes money when similar days lead to similar results.",
+  "loses": "It loses when the future stops looking like the past.",
+  "data": "daily prices and volume",
+  "code": "knn"
+ },
+ {
+  "id": "3.18",
+  "name": "Statistical arbitrage",
+  "market": "Stocks",
+  "how": "Forecast the return of many stocks, then let an optimizer choose position sizes with the best balance of expected return and risk, with equal dollars bought and sold.",
+  "wins": "It makes money when many small forecasts are slightly right.",
+  "loses": "It loses when forecasts fail or risk estimates are wrong.",
+  "data": "return forecasts and daily prices",
+  "code": null
+ },
+ {
+  "id": "3.19",
+  "name": "Market making",
+  "market": "Stocks",
+  "how": "Offer to buy at the bid (the lower quoted price) and to sell at the ask (the higher one), and earn the difference between them.",
+  "wins": "It makes money when most other traders have no special information.",
+  "loses": "It loses when better informed or faster traders fill its orders.",
+  "data": "live order book",
+  "code": null
+ },
+ {
+  "id": "3.20",
+  "name": "Alpha combo",
+  "market": "Stocks",
+  "how": "Combine a very large number of weak trading signals into one. Give more weight to steady signals and less to jumpy or overlapping ones.",
+  "wins": "It makes money when many weak signals add up and share costs.",
+  "loses": "It loses when the signals fade or share one mistake.",
+  "data": "returns of many signals",
+  "code": null
+ },
+ {
+  "id": "4.1",
+  "name": "Sector momentum rotation",
+  "market": "ETFs",
+  "how": "Rank sector funds by their return over the last 6 to 12 months. Buy the strongest ones and hold them for 1 to 3 months.",
+  "wins": "It makes money when strong sectors stay strong.",
+  "loses": "It loses when leadership changes quickly between sectors.",
+  "data": "daily prices",
+  "code": "sector_momentum"
+ },
+ {
+  "id": "4.1.1",
+  "name": "Sector momentum with a moving average",
+  "market": "ETFs",
+  "how": "Rank sector funds by momentum (past return). Buy a leader only above its average price of the last 100 to 200 days, and sell a laggard only below its own.",
+  "wins": "It makes money when sector strength and the long trend agree.",
+  "loses": "It loses when the filter reacts late to a turn.",
+  "data": "daily prices",
+  "code": "sector_momentum_filtered"
+ },
+ {
+  "id": "4.1.2",
+  "name": "Dual momentum",
+  "market": "ETFs",
+  "how": "Buy the strongest sector funds only while the whole market is above its 100 to 200 day average. Otherwise hold something unrelated, such as gold or Treasury bonds.",
+  "wins": "It makes money in long rises and can avoid long falls.",
+  "loses": "It loses when the market crosses its average again and again.",
+  "data": "daily prices",
+  "code": "dual_momentum"
+ },
+ {
+  "id": "4.2",
+  "name": "Alpha rotation",
+  "market": "ETFs",
+  "how": "Over about one year, measure the part of each fund's return that market, size and value do not explain. Buy the funds where this extra return is highest.",
+  "wins": "It makes money when the extra return continues.",
+  "loses": "It loses when the extra return was only luck.",
+  "data": "daily prices and factor returns",
+  "code": null
+ },
+ {
+  "id": "4.3",
+  "name": "R-squared",
+  "market": "ETFs",
+  "how": "Measure how closely each fund follows common market factors. Buy funds that follow them least and have high extra return. Sell funds that follow them most and have low extra return.",
+  "wins": "It makes money when independent funds keep their extra return.",
+  "loses": "It loses when being different only means more risk.",
+  "data": "fund returns and factor returns",
+  "code": null
+ },
+ {
+  "id": "4.4",
+  "name": "ETF mean reversion",
+  "market": "ETFs",
+  "how": "See where the fund closed between its low and high of the day. Buy funds that closed near the low and sell funds that closed near the high.",
+  "wins": "It makes money when one-day moves are partly undone.",
+  "loses": "It loses when the move continues or trading costs are high.",
+  "data": "daily prices",
+  "code": "etf_mean_reversion"
+ },
+ {
+  "id": "4.5",
+  "name": "Leveraged ETFs",
+  "market": "ETFs",
+  "how": "Bet against a 2x or 3x fund and its inverse twin on the same index. Put the cash in Treasury bonds. Daily rebalancing tends to wear both funds down.",
+  "wins": "It makes money when the index swings without a direction.",
+  "loses": "It loses when the index moves strongly one way.",
+  "data": "daily prices and borrowing fees",
+  "code": null
+ },
+ {
+  "id": "4.6",
+  "name": "Multi-asset trend following",
+  "market": "ETFs",
+  "how": "Keep only funds that rose over the last 6 to 12 months and trade above their 100 to 200 day average. Give more money to strong and calm ones.",
+  "wins": "It makes money when several markets trend up for months.",
+  "loses": "It loses when trends reverse suddenly.",
+  "data": "daily prices",
+  "code": "multi_asset_trend"
+ },
+ {
+  "id": "8.1",
+  "name": "Moving averages with a noise filter",
+  "market": "Currencies",
+  "how": "Smooth the exchange rate with the Hodrick-Prescott filter, which removes small jumps. Buy when the short average of the smooth line is above the long one, and sell when below.",
+  "wins": "It makes money when a currency trends for months.",
+  "loses": "It loses when the filter notices a turn too late.",
+  "data": "daily or monthly prices",
+  "code": "hp_moving_averages"
+ },
+ {
+  "id": "8.2",
+  "name": "Carry trade",
+  "market": "Currencies",
+  "how": "Borrow a currency with a low interest rate and hold one with a high interest rate. In practice, buy the currency whose forward price is below today's price.",
+  "wins": "It makes money when exchange rates stay calm and interest adds up.",
+  "loses": "It loses when the high-rate currency drops suddenly.",
+  "data": "spot and forward exchange rates",
+  "code": null
+ },
+ {
+  "id": "8.2.1",
+  "name": "High-minus-low carry",
+  "market": "Currencies",
+  "how": "Rank many currencies by interest rate gap. Buy the group with the highest rates and sell the group with the lowest, using contracts of about one month.",
+  "wins": "It makes money when high-rate currencies fall less than expected.",
+  "loses": "It loses in crises, when high-rate currencies fall together.",
+  "data": "spot and forward exchange rates",
+  "code": null
+ },
+ {
+  "id": "8.3",
+  "name": "Dollar carry trade",
+  "market": "Currencies",
+  "how": "Average the interest rate gap between a basket of foreign currencies and the dollar. If foreign rates are higher, buy the whole basket. If lower, sell it.",
+  "wins": "It makes money when foreign currencies hold their value and pay more interest.",
+  "loses": "It loses when the dollar rises in a panic.",
+  "data": "spot and forward exchange rates",
+  "code": null
+ },
+ {
+  "id": "8.4",
+  "name": "Momentum and carry combo",
+  "market": "Currencies",
+  "how": "Run a trend rule and a carry rule together. Choose the split of money that would have given the smallest swings in the past.",
+  "wins": "It makes money when one rule covers the weak periods of the other.",
+  "loses": "It loses when both rules fail together.",
+  "data": "exchange rates and interest rates",
+  "code": null
+ },
+ {
+  "id": "8.5",
+  "name": "Triangular arbitrage",
+  "market": "Currencies",
+  "how": "Change currency A into B, B into C, and C back into A at live prices. Trade only when you end with more than you started with.",
+  "wins": "It makes money when three quotes disagree for a moment.",
+  "loses": "It loses when prices move before all three trades finish.",
+  "data": "live currency quotes",
+  "code": null
+ },
+ {
+  "id": "9.1",
+  "name": "Roll yield",
+  "market": "Commodities",
+  "how": "Divide the price of the nearest futures contract by the next one. Buy commodities with the highest ratio and sell those with the lowest.",
+  "wins": "It makes money when contracts drift toward today's price as they age.",
+  "loses": "It loses when the spot price moves against the position.",
+  "data": "prices of two futures contracts",
+  "code": null
+ },
+ {
+  "id": "9.2",
+  "name": "Hedging pressure",
+  "market": "Commodities",
+  "how": "Read the weekly CFTC report. Buy commodities where speculators mostly buy and producers mostly sell. Sell where the opposite is true. Hold for about 6 months.",
+  "wins": "It makes money when producers pay others to take their risk.",
+  "loses": "It loses when the crowd in the report is wrong.",
+  "data": "weekly CFTC trader reports",
+  "code": null
+ },
+ {
+  "id": "9.3",
+  "name": "Diversifying with commodities",
+  "market": "Commodities",
+  "how": "Keep a fixed part of a stock portfolio in commodities and restore that share every month or year. An active version changes the share when the Federal Reserve changes rates.",
+  "wins": "It helps when commodities rise while stocks fall.",
+  "loses": "It hurts when stocks and commodities fall together.",
+  "data": "daily prices",
+  "code": null
+ },
+ {
+  "id": "9.4",
+  "name": "Commodity value",
+  "market": "Commodities",
+  "how": "Divide the price of five years ago by the price today. Buy the third of commodities with the highest ratio, sell the lowest third, and update every month.",
+  "wins": "It makes money when prices return toward old levels.",
+  "loses": "It loses when supply or demand has changed for good.",
+  "data": "daily prices",
+  "code": "commodity_value"
+ },
+ {
+  "id": "9.5",
+  "name": "Skewness premium",
+  "market": "Commodities",
+  "how": "Check whether past big moves were mostly drops or jumps, which is called skewness. Buy commodities with more big drops, and sell those with more big jumps.",
+  "wins": "It makes money when buyers overpay for a chance of big jumps.",
+  "loses": "It loses when another big drop or jump arrives.",
+  "data": "daily prices",
+  "code": "skewness_premium"
+ },
+ {
+  "id": "9.6",
+  "name": "Pricing models",
+  "market": "Commodities",
+  "how": "Fit a model where the price is pulled back to a long-term level. Buy futures priced below the model and sell those priced above it.",
+  "wins": "It makes money when market prices move toward the model price.",
+  "loses": "It loses when the model only fits the past.",
+  "data": "futures prices for many dates",
+  "code": null
+ },
+ {
+  "id": "10.1",
+  "name": "Hedging with futures",
+  "market": "Futures",
+  "how": "If you must buy something later, buy a futures contract now to fix the price. If you must sell later, sell a contract now.",
+  "wins": "It pays when the price moves against your business.",
+  "loses": "It costs money when the price moves in your favor.",
+  "data": "futures and spot prices",
+  "code": null
+ },
+ {
+  "id": "10.1.1",
+  "name": "Cross-hedging",
+  "market": "Futures",
+  "how": "If your asset has no futures contract, use the contract of a similar asset. Choose the size from how closely the two prices moved in the past.",
+  "wins": "It works when the two prices move together.",
+  "loses": "It fails when the two prices drift apart.",
+  "data": "futures and spot prices",
+  "code": null
+ },
+ {
+  "id": "10.1.2",
+  "name": "Interest rate hedging",
+  "market": "Futures",
+  "how": "Protect a bond with interest rate futures. Sell futures if you fear higher rates, and buy if you fear lower ones. Match the size to each side's sensitivity to rates.",
+  "wins": "It pays when rates move the way you feared.",
+  "loses": "It fails when the bond and the futures move differently.",
+  "data": "bond and futures prices, bond durations",
+  "code": null
+ },
+ {
+  "id": "10.2",
+  "name": "Calendar spread",
+  "market": "Futures",
+  "how": "Buy the nearest contract and sell a later one if you expect scarce supply or strong demand. Do the reverse if you expect plenty of supply or weak demand.",
+  "wins": "It makes money when the near contract moves more, as expected.",
+  "loses": "It loses when supply or demand surprises the other way.",
+  "data": "prices of two futures contracts",
+  "code": null
+ },
+ {
+  "id": "10.3",
+  "name": "Contrarian trading",
+  "market": "Futures",
+  "how": "Each week, compare every futures contract with the average return of all. Buy last week's losers and sell last week's winners, with more money on bigger gaps.",
+  "wins": "It makes money when last week's moves are partly undone.",
+  "loses": "It loses when last week's trend continues.",
+  "data": "daily prices",
+  "code": "contrarian"
+ },
+ {
+  "id": "10.3.1",
+  "name": "Contrarian trading with volume",
+  "market": "Futures",
+  "how": "Keep the half of contracts whose weekly volume grew most, then the half of those where open interest (contracts still open) grew least. Buy last week's losers and sell the winners.",
+  "wins": "It makes money when heavy trading pushed prices too far.",
+  "loses": "It loses when heavy trading marks the start of a trend.",
+  "data": "daily prices, volume and open interest",
+  "code": "contrarian_volume"
+ },
+ {
+  "id": "10.4",
+  "name": "Trend following",
+  "market": "Futures",
+  "how": "Buy futures that rose over the past period and sell those that fell. Give each one less money when its price is jumpier.",
+  "wins": "It makes money when markets move one way for months.",
+  "loses": "It loses when markets go sideways or turn suddenly.",
+  "data": "daily prices",
+  "code": "trend_following"
+ }
+]

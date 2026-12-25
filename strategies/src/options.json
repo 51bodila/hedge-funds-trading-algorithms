@@ -1,0 +1,524 @@
+[
+  {
+    "id": "2.2",
+    "name": "Covered call",
+    "market": "Options",
+    "how": "You own the stock and sell a call (right to buy) on it, usually at a higher price, to collect a fee.",
+    "wins": "It gains when the stock stays flat or rises modestly.",
+    "loses": "It loses when the stock falls by more than the fee you collected.",
+    "data": "option chain"
+  },
+  {
+    "id": "2.3",
+    "name": "Covered put",
+    "market": "Options",
+    "how": "You sell borrowed stock and also sell a put (right to sell), usually at a lower price, to collect a fee.",
+    "wins": "It gains when the stock stays flat or falls modestly.",
+    "loses": "It loses without limit when the stock rises past your entry plus the fee.",
+    "data": "option chain"
+  },
+  {
+    "id": "2.4",
+    "name": "Protective put",
+    "market": "Options",
+    "how": "You own the stock and buy a put (right to sell) that works as insurance against a fall.",
+    "wins": "It gains when the stock rises by more than the insurance cost.",
+    "loses": "It loses a limited amount when the stock falls or stays flat.",
+    "data": "option chain"
+  },
+  {
+    "id": "2.5",
+    "name": "Protective call",
+    "market": "Options",
+    "how": "You sell borrowed stock and buy a call (right to buy) that works as insurance against a rise.",
+    "wins": "It gains when the stock falls by more than the insurance cost.",
+    "loses": "It loses a limited amount when the stock rises or stays flat.",
+    "data": "option chain"
+  },
+  {
+    "id": "2.6",
+    "name": "Bull call spread",
+    "market": "Options",
+    "how": "You buy a call (right to buy) near today's price and sell another call at a higher price to cut the cost.",
+    "wins": "It gains when the stock rises, up to the higher strike (agreed price).",
+    "loses": "It loses the cost when the stock ends below the lower strike (agreed price).",
+    "data": "option chain"
+  },
+  {
+    "id": "2.7",
+    "name": "Bull put spread",
+    "market": "Options",
+    "how": "You sell a put (right to sell) below today's price and buy a cheaper put at an even lower price as protection.",
+    "wins": "It gains when the stock stays above the higher strike (agreed price).",
+    "loses": "It loses a limited amount when the stock falls below both agreed prices.",
+    "data": "option chain"
+  },
+  {
+    "id": "2.8",
+    "name": "Bear call spread",
+    "market": "Options",
+    "how": "You sell a call (right to buy) above today's price and buy a cheaper call at an even higher price as protection.",
+    "wins": "It gains when the stock stays below the lower strike (agreed price).",
+    "loses": "It loses a limited amount when the stock rises above both agreed prices.",
+    "data": "option chain"
+  },
+  {
+    "id": "2.9",
+    "name": "Bear put spread",
+    "market": "Options",
+    "how": "You buy a put (right to sell) near today's price and sell another put at a lower price to cut the cost.",
+    "wins": "It gains when the stock falls, down to the lower strike (agreed price).",
+    "loses": "It loses the cost when the stock ends above the higher strike (agreed price).",
+    "data": "option chain"
+  },
+  {
+    "id": "2.10",
+    "name": "Long synthetic forward",
+    "market": "Options",
+    "how": "You buy a call (right to buy) and sell a put (right to sell) at the same price, which copies owning the stock.",
+    "wins": "It gains when the stock rises above the agreed price plus any cost.",
+    "loses": "It loses heavily when the stock falls, much like owning it.",
+    "data": "option chain"
+  },
+  {
+    "id": "2.11",
+    "name": "Short synthetic forward",
+    "market": "Options",
+    "how": "You buy a put (right to sell) and sell a call (right to buy) at the same price, which copies betting against the stock.",
+    "wins": "It gains when the stock falls below the agreed price minus any cost.",
+    "loses": "It loses without limit when the stock keeps rising.",
+    "data": "option chain"
+  },
+  {
+    "id": "2.12",
+    "name": "Long risk reversal",
+    "market": "Options",
+    "how": "You buy a call (right to buy) above today's price and sell a put (right to sell) below it to help pay for the call.",
+    "wins": "It gains when the stock rises well above the call's agreed price.",
+    "loses": "It loses heavily when the stock falls well below the put's agreed price.",
+    "data": "option chain"
+  },
+  {
+    "id": "2.13",
+    "name": "Short risk reversal",
+    "market": "Options",
+    "how": "You buy a put (right to sell) below today's price and sell a call (right to buy) above it to help pay for the put.",
+    "wins": "It gains when the stock falls well below the put's agreed price.",
+    "loses": "It loses without limit when the stock rises well above the call's agreed price.",
+    "data": "option chain"
+  },
+  {
+    "id": "2.14",
+    "name": "Bull call ladder",
+    "market": "Options",
+    "how": "You buy one call (right to buy) near today's price and sell two calls at two higher prices to reduce the cost.",
+    "wins": "It gains most when the stock ends between the two higher prices.",
+    "loses": "It loses without limit when the stock rises far above the highest price.",
+    "data": "option chain"
+  },
+  {
+    "id": "2.15",
+    "name": "Bull put ladder",
+    "market": "Options",
+    "how": "You sell one put (right to sell) near today's price and buy two puts at two lower prices.",
+    "wins": "It gains when the stock falls sharply, below both lower prices.",
+    "loses": "It loses a limited amount when the stock ends between the two lower prices.",
+    "data": "option chain"
+  },
+  {
+    "id": "2.16",
+    "name": "Bear call ladder",
+    "market": "Options",
+    "how": "You sell one call (right to buy) near today's price and buy two calls at two higher prices.",
+    "wins": "It gains when the stock rises sharply, above both higher prices.",
+    "loses": "It loses a limited amount when the stock ends between the two higher prices.",
+    "data": "option chain"
+  },
+  {
+    "id": "2.17",
+    "name": "Bear put ladder",
+    "market": "Options",
+    "how": "You buy one put (right to sell) near today's price and sell two puts at two lower prices to reduce the cost.",
+    "wins": "It gains most when the stock ends between the two lower prices.",
+    "loses": "It loses heavily when the stock falls far below the lowest price.",
+    "data": "option chain"
+  },
+  {
+    "id": "2.18",
+    "name": "Calendar call spread",
+    "market": "Options",
+    "how": "You buy a call (right to buy) that expires later and sell a call at the same price that expires sooner.",
+    "wins": "It gains when the stock sits near the agreed price at the first expiry.",
+    "loses": "It loses up to the cost when the stock moves far either way.",
+    "data": "option chain"
+  },
+  {
+    "id": "2.19",
+    "name": "Calendar put spread",
+    "market": "Options",
+    "how": "You buy a put (right to sell) that expires later and sell a put at the same price that expires sooner.",
+    "wins": "It gains when the stock sits near the agreed price at the first expiry.",
+    "loses": "It loses when the stock moves far from the agreed price either way.",
+    "data": "option chain"
+  },
+  {
+    "id": "2.20",
+    "name": "Diagonal call spread",
+    "market": "Options",
+    "how": "You buy a later-expiring call (right to buy) far below today's price and sell a sooner-expiring call above today's price.",
+    "wins": "It gains when the stock rises toward the sold call's price by first expiry.",
+    "loses": "It loses up to the cost when the stock falls sharply.",
+    "data": "option chain"
+  },
+  {
+    "id": "2.21",
+    "name": "Diagonal put spread",
+    "market": "Options",
+    "how": "You buy a later-expiring put (right to sell) far above today's price and sell a sooner-expiring put below today's price.",
+    "wins": "It gains when the stock falls toward the sold put's price by first expiry.",
+    "loses": "It loses up to the cost when the stock rises sharply.",
+    "data": "option chain"
+  },
+  {
+    "id": "2.22",
+    "name": "Long straddle",
+    "market": "Options",
+    "how": "You buy a call (right to buy) and a put (right to sell) at the same price, near today's stock price.",
+    "wins": "It gains when the stock moves either way by more than the total cost.",
+    "loses": "It loses up to the total cost when the stock barely moves.",
+    "data": "option chain"
+  },
+  {
+    "id": "2.23",
+    "name": "Long strangle",
+    "market": "Options",
+    "how": "You buy a call (right to buy) above today's price and a put (right to sell) below it, which costs less than a straddle.",
+    "wins": "It gains when the stock makes a very large move either way.",
+    "loses": "It loses the full cost when the stock ends between the two prices.",
+    "data": "option chain"
+  },
+  {
+    "id": "2.24",
+    "name": "Long guts",
+    "market": "Options",
+    "how": "You buy a call (right to buy) below today's price and a put (right to sell) above it, so both already have value.",
+    "wins": "It gains when the stock makes a large move either way.",
+    "loses": "It loses a limited amount when the stock ends between the two prices.",
+    "data": "option chain"
+  },
+  {
+    "id": "2.25",
+    "name": "Short straddle",
+    "market": "Options",
+    "how": "You sell a call (right to buy) and a put (right to sell) at the same price, near today's stock price, to collect both fees.",
+    "wins": "It gains when the stock stays close to the agreed price.",
+    "loses": "It loses without limit when the stock moves far, especially upward.",
+    "data": "option chain"
+  },
+  {
+    "id": "2.26",
+    "name": "Short strangle",
+    "market": "Options",
+    "how": "You sell a call (right to buy) above today's price and a put (right to sell) below it to collect both fees.",
+    "wins": "It gains when the stock ends between or near the two prices.",
+    "loses": "It loses without limit when the stock moves far, especially upward.",
+    "data": "option chain"
+  },
+  {
+    "id": "2.27",
+    "name": "Short guts",
+    "market": "Options",
+    "how": "You sell a call (right to buy) below today's price and a put (right to sell) above it to collect two larger fees.",
+    "wins": "It gains when the stock ends between or near the two prices.",
+    "loses": "It loses without limit when the stock moves far, especially upward.",
+    "data": "option chain"
+  },
+  {
+    "id": "2.28",
+    "name": "Long call synthetic straddle",
+    "market": "Options",
+    "how": "You sell borrowed stock and buy two of the same call (right to buy) near today's price, which copies a long straddle.",
+    "wins": "It gains when the stock makes a large move either way.",
+    "loses": "It loses a limited amount when the stock barely moves.",
+    "data": "option chain"
+  },
+  {
+    "id": "2.29",
+    "name": "Long put synthetic straddle",
+    "market": "Options",
+    "how": "You buy the stock and two of the same put (right to sell) near today's price, which copies a long straddle.",
+    "wins": "It gains when the stock makes a large move either way.",
+    "loses": "It loses a limited amount when the stock barely moves.",
+    "data": "option chain"
+  },
+  {
+    "id": "2.30",
+    "name": "Short call synthetic straddle",
+    "market": "Options",
+    "how": "You buy the stock and sell two of the same call (right to buy) near today's price, which copies a short straddle.",
+    "wins": "It gains when the stock stays close to the agreed price.",
+    "loses": "It loses without limit when the stock moves far, especially upward.",
+    "data": "option chain"
+  },
+  {
+    "id": "2.31",
+    "name": "Short put synthetic straddle",
+    "market": "Options",
+    "how": "You sell borrowed stock and sell two of the same put (right to sell) near today's price, which copies a short straddle.",
+    "wins": "It gains when the stock stays close to the agreed price.",
+    "loses": "It loses without limit when the stock moves far, especially upward.",
+    "data": "option chain"
+  },
+  {
+    "id": "2.32",
+    "name": "Covered short straddle",
+    "market": "Options",
+    "how": "You own the stock and sell both a call (right to buy) and a put (right to sell) at the same price to collect two fees.",
+    "wins": "It gains most when the stock ends at or above the agreed price.",
+    "loses": "It loses about twice as fast as the stock when the price falls.",
+    "data": "option chain"
+  },
+  {
+    "id": "2.33",
+    "name": "Covered short strangle",
+    "market": "Options",
+    "how": "You own the stock, sell a call (right to buy) above today's price and sell a put (right to sell) below it.",
+    "wins": "It gains most when the stock ends at or above the call's price.",
+    "loses": "It loses when the stock falls, and faster below the put's agreed price.",
+    "data": "option chain"
+  },
+  {
+    "id": "2.34",
+    "name": "Strap",
+    "market": "Options",
+    "how": "You buy two of the same call (right to buy) and one put (right to sell) at one price near today's stock price.",
+    "wins": "It gains on a large move either way, and more on a rise.",
+    "loses": "It loses up to the total cost when the stock barely moves.",
+    "data": "option chain"
+  },
+  {
+    "id": "2.35",
+    "name": "Strip",
+    "market": "Options",
+    "how": "You buy one call (right to buy) and two of the same put (right to sell) at one price near today's stock price.",
+    "wins": "It gains on a large move either way, and more on a fall.",
+    "loses": "It loses up to the total cost when the stock barely moves.",
+    "data": "option chain"
+  },
+  {
+    "id": "2.36",
+    "name": "Call ratio backspread",
+    "market": "Options",
+    "how": "You sell one call (right to buy) near today's price and buy two calls at a higher price.",
+    "wins": "It gains when the stock rises sharply, well past the higher price.",
+    "loses": "It loses most when the stock ends exactly at the higher price.",
+    "data": "option chain"
+  },
+  {
+    "id": "2.37",
+    "name": "Put ratio backspread",
+    "market": "Options",
+    "how": "You sell one put (right to sell) near today's price and buy two puts at a lower price.",
+    "wins": "It gains when the stock falls sharply, well past the lower price.",
+    "loses": "It loses most when the stock ends exactly at the lower price.",
+    "data": "option chain"
+  },
+  {
+    "id": "2.38",
+    "name": "Ratio call spread",
+    "market": "Options",
+    "how": "You buy one call (right to buy) below today's price and sell two calls near today's price.",
+    "wins": "It gains most when the stock ends at the price of the sold calls.",
+    "loses": "It loses without limit when the stock rises sharply.",
+    "data": "option chain"
+  },
+  {
+    "id": "2.39",
+    "name": "Ratio put spread",
+    "market": "Options",
+    "how": "You buy one put (right to sell) above today's price and sell two puts near today's price.",
+    "wins": "It gains most when the stock ends at the price of the sold puts.",
+    "loses": "It loses heavily when the stock falls sharply.",
+    "data": "option chain"
+  },
+  {
+    "id": "2.40",
+    "name": "Long call butterfly",
+    "market": "Options",
+    "how": "You buy one call (right to buy) below and one above today's price, and sell two calls exactly halfway between them.",
+    "wins": "It gains most when the stock ends at the middle price.",
+    "loses": "It loses the small cost when the stock ends beyond either outer price.",
+    "data": "option chain"
+  },
+  {
+    "id": "2.40.1",
+    "name": "Modified call butterfly",
+    "market": "Options",
+    "how": "You buy one call (right to buy) below and one above today's price, and sell two between them, closer to the upper one.",
+    "wins": "It gains most when the stock ends at the middle price.",
+    "loses": "It loses the full cost when the stock ends below the lowest price.",
+    "data": "option chain"
+  },
+  {
+    "id": "2.41",
+    "name": "Long put butterfly",
+    "market": "Options",
+    "how": "You buy one put (right to sell) below and one above today's price, and sell two puts exactly halfway between them.",
+    "wins": "It gains most when the stock ends at the middle price.",
+    "loses": "It loses the small cost when the stock ends beyond either outer price.",
+    "data": "option chain"
+  },
+  {
+    "id": "2.41.1",
+    "name": "Modified put butterfly",
+    "market": "Options",
+    "how": "You buy one put (right to sell) below and one above today's price, and sell two between them, closer to the upper one.",
+    "wins": "It gains most when the stock ends at the middle price.",
+    "loses": "It loses most when the stock ends below the lowest price.",
+    "data": "option chain"
+  },
+  {
+    "id": "2.42",
+    "name": "Short call butterfly",
+    "market": "Options",
+    "how": "You sell one call (right to buy) below and one above today's price, and buy two calls exactly halfway between them.",
+    "wins": "It gains the small fee when the stock ends beyond either outer price.",
+    "loses": "It loses most when the stock ends at the middle price.",
+    "data": "option chain"
+  },
+  {
+    "id": "2.43",
+    "name": "Short put butterfly",
+    "market": "Options",
+    "how": "You sell one put (right to sell) below and one above today's price, and buy two puts exactly halfway between them.",
+    "wins": "It gains the small fee when the stock ends beyond either outer price.",
+    "loses": "It loses most when the stock ends at the middle price.",
+    "data": "option chain"
+  },
+  {
+    "id": "2.44",
+    "name": "Long iron butterfly",
+    "market": "Options",
+    "how": "You sell a call (right to buy) and a put (right to sell) near today's price, then buy a higher call and a lower put as protection.",
+    "wins": "It gains when the stock stays close to the middle price.",
+    "loses": "It loses a limited amount when the stock moves beyond either outer price.",
+    "data": "option chain"
+  },
+  {
+    "id": "2.45",
+    "name": "Short iron butterfly",
+    "market": "Options",
+    "how": "You buy a call (right to buy) and a put (right to sell) near today's price, then sell a higher call and a lower put.",
+    "wins": "It gains when the stock moves far from the middle price either way.",
+    "loses": "It loses up to the cost when the stock stays near the middle price.",
+    "data": "option chain"
+  },
+  {
+    "id": "2.46",
+    "name": "Long call condor",
+    "market": "Options",
+    "how": "At four rising prices, you buy the first call (right to buy), sell the second and third, and buy the fourth.",
+    "wins": "It gains most when the stock ends between the two middle prices.",
+    "loses": "It loses the small cost when the stock ends beyond either outer price.",
+    "data": "option chain"
+  },
+  {
+    "id": "2.47",
+    "name": "Long put condor",
+    "market": "Options",
+    "how": "At four rising prices, you buy the first put (right to sell), sell the second and third, and buy the fourth.",
+    "wins": "It gains most when the stock ends between the two middle prices.",
+    "loses": "It loses the small cost when the stock ends beyond either outer price.",
+    "data": "option chain"
+  },
+  {
+    "id": "2.48",
+    "name": "Short call condor",
+    "market": "Options",
+    "how": "At four rising prices, you sell the first call (right to buy), buy the second and third, and sell the fourth.",
+    "wins": "It gains the small fee when the stock ends beyond either outer price.",
+    "loses": "It loses most when the stock ends between the two middle prices.",
+    "data": "option chain"
+  },
+  {
+    "id": "2.49",
+    "name": "Short put condor",
+    "market": "Options",
+    "how": "At four rising prices, you sell the first put (right to sell), buy the second and third, and sell the fourth.",
+    "wins": "It gains the small fee when the stock ends beyond either outer price.",
+    "loses": "It loses most when the stock ends between the two middle prices.",
+    "data": "option chain"
+  },
+  {
+    "id": "2.50",
+    "name": "Long iron condor",
+    "market": "Options",
+    "how": "You sell a put (right to sell) below and a call (right to buy) above today's price, then buy a further put and call as protection.",
+    "wins": "It gains the fee when the stock ends between the two sold prices.",
+    "loses": "It loses a limited amount when the stock moves beyond either outer price.",
+    "data": "option chain"
+  },
+  {
+    "id": "2.51",
+    "name": "Short iron condor",
+    "market": "Options",
+    "how": "You buy a put (right to sell) below and a call (right to buy) above today's price, then sell a further put and call.",
+    "wins": "It gains when the stock moves far enough either way to cover the cost.",
+    "loses": "It loses the cost when the stock ends between the two bought prices.",
+    "data": "option chain"
+  },
+  {
+    "id": "2.52",
+    "name": "Long box",
+    "market": "Options",
+    "how": "You buy a low call (right to buy) and a high put (right to sell), then sell a high call and a low put at the same prices.",
+    "wins": "It gains when the fixed final payment is larger than the cost.",
+    "loses": "It loses when the cost and trading fees exceed the fixed final payment.",
+    "data": "option chain"
+  },
+  {
+    "id": "2.53",
+    "name": "Collar",
+    "market": "Options",
+    "how": "You own the stock, buy a put (right to sell) below today's price and sell a call (right to buy) above it to help pay.",
+    "wins": "It gains when the stock rises, up to the call's agreed price.",
+    "loses": "It loses a limited amount when the stock falls toward the put's price.",
+    "data": "option chain"
+  },
+  {
+    "id": "2.54",
+    "name": "Bullish short seagull spread",
+    "market": "Options",
+    "how": "You buy a call (right to buy) near today's price, then sell a higher call and a lower put (right to sell) to pay for it.",
+    "wins": "It gains when the stock rises, up to the highest price.",
+    "loses": "It loses heavily when the stock falls well below the put's agreed price.",
+    "data": "option chain"
+  },
+  {
+    "id": "2.55",
+    "name": "Bearish long seagull spread",
+    "market": "Options",
+    "how": "You buy a put (right to sell) below today's price, sell a call (right to buy) near it, and buy a higher call as protection.",
+    "wins": "It gains when the stock falls well below the put's agreed price.",
+    "loses": "It loses a limited amount when the stock rises to the highest price.",
+    "data": "option chain"
+  },
+  {
+    "id": "2.56",
+    "name": "Bearish short seagull spread",
+    "market": "Options",
+    "how": "You buy a put (right to sell) near today's price, then sell a lower put and a higher call (right to buy) to pay for it.",
+    "wins": "It gains when the stock falls, down to the lowest price.",
+    "loses": "It loses without limit when the stock rises above the call's agreed price.",
+    "data": "option chain"
+  },
+  {
+    "id": "2.57",
+    "name": "Bullish long seagull spread",
+    "market": "Options",
+    "how": "You buy a call (right to buy) above today's price, sell a put (right to sell) near it, and buy a lower put as protection.",
+    "wins": "It gains when the stock rises well above the call's agreed price.",
+    "loses": "It loses a limited amount when the stock falls to the lowest price.",
+    "data": "option chain"
+  }
+]

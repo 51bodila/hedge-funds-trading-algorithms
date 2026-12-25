@@ -1,0 +1,407 @@
+[
+ {
+  "id": "5.2",
+  "name": "Bond bullet",
+  "market": "Bonds",
+  "how": "Buy bonds that all mature around the same date. Pick a far date if you expect interest rates to fall, or a near date if you expect them to rise. Spread purchases over time.",
+  "wins": "Rates move the way you expected for your chosen maturity.",
+  "loses": "Rates move the other way, and one maturity holds all your money.",
+  "data": "Bond prices, yields and maturity dates"
+ },
+ {
+  "id": "5.3",
+  "name": "Bond barbell",
+  "market": "Bonds",
+  "how": "Buy only short-term and long-term bonds, and skip the middle. The long bonds pay more, and the short bonds return cash that you can reinvest if interest rates rise.",
+  "wins": "Rates fall, or the gap between long and short rates shrinks.",
+  "loses": "Long rates rise, and reinvested short bonds do not make up the loss.",
+  "data": "Bond yields, prices and maturities"
+ },
+ {
+  "id": "5.4",
+  "name": "Bond ladder",
+  "market": "Bonds",
+  "how": "Split your money equally across bonds with evenly spaced maturity dates, for example ten steps. When the shortest bond is close to maturity, sell it and buy a new one at the far end.",
+  "wins": "Coupons arrive steadily, and maturing money is reinvested at good rates.",
+  "loses": "Interest rates rise and push down the price of every step.",
+  "data": "Bond prices, coupons and maturity dates"
+ },
+ {
+  "id": "5.5",
+  "name": "Bond immunization",
+  "market": "Bonds",
+  "how": "You owe a fixed sum on a known date. Buy two or three bonds whose average duration (price sensitivity to interest rates) matches that date, and rebalance the mix regularly.",
+  "wins": "All rates move together, so price changes and reinvested income roughly cancel.",
+  "loses": "Short and long rates move differently, or rebalancing costs pile up.",
+  "data": "Payment date, bond yields and durations"
+ },
+ {
+  "id": "5.6",
+  "name": "Dollar-duration-neutral butterfly",
+  "market": "Bonds",
+  "how": "Buy a short-term and a long-term bond, and sell a medium-term bond for the same total money. Choose sizes so that an equal move in all interest rates cancels out.",
+  "wins": "The medium-term yield rises compared with the short-term and long-term yields.",
+  "loses": "The medium-term yield falls compared with the other two yields.",
+  "data": "Yields and durations of three bonds"
+ },
+ {
+  "id": "5.7",
+  "name": "Fifty-fifty butterfly",
+  "market": "Bonds",
+  "how": "Buy a short-term and a long-term bond, and sell a medium-term one. Each bought bond carries exactly half of the sold bond's interest rate sensitivity, so the money amounts do not match.",
+  "wins": "The medium-term yield rises compared with the average of the other two.",
+  "loses": "The medium-term yield falls, or the extra cash needed costs too much.",
+  "data": "Yields and durations of three bonds"
+ },
+ {
+  "id": "5.8",
+  "name": "Regression-weighted butterfly",
+  "market": "Bonds",
+  "how": "Buy short-term and long-term bonds, and sell a medium-term one. Past data shows how much more the short side moves, usually more than one to one, and that ratio sets the sizes.",
+  "wins": "The medium-term yield rises, and the past ratio still holds.",
+  "loses": "The past ratio breaks, or the medium-term yield falls.",
+  "data": "Yield history for three maturities"
+ },
+ {
+  "id": "5.8.1",
+  "name": "Maturity-weighted butterfly",
+  "market": "Bonds",
+  "how": "Buy short-term and long-term bonds, and sell a medium-term one. The size ratio is the gap from short to medium maturity divided by the gap from medium to long maturity.",
+  "wins": "The medium-term yield rises compared with the short-term and long-term yields.",
+  "loses": "The medium-term yield falls, or the curve bends in an unexpected way.",
+  "data": "Maturities, yields and durations"
+ },
+ {
+  "id": "5.9",
+  "name": "Low-risk bonds",
+  "market": "Bonds",
+  "how": "Take company bonds rated AAA to A-, and buy the tenth with the shortest maturities. You can do the same with riskier bonds rated BB+ to B-.",
+  "wins": "Safer, shorter bonds keep giving better returns for the risk they carry.",
+  "loses": "Long or risky bonds rally, or companies in your list default.",
+  "data": "Bond ratings, maturities and prices"
+ },
+ {
+  "id": "5.10",
+  "name": "Bond value",
+  "market": "Bonds",
+  "how": "Estimate the fair extra yield of each bond over a risk-free bond from its credit rating and maturity. Buy the tenth of bonds whose real extra yield is highest compared with that estimate.",
+  "wins": "The market corrects, and the extra yield falls toward the estimate.",
+  "loses": "The bond looked cheap because the company really was in trouble.",
+  "data": "Bond yields, ratings and maturities"
+ },
+ {
+  "id": "5.11",
+  "name": "Bond carry",
+  "market": "Bonds",
+  "how": "For each bond, estimate the return if interest rates stay exactly as they are today. Buy the tenth of bonds with the highest estimate and sell short the tenth with the lowest.",
+  "wins": "The interest rate curve stays roughly the same while you hold.",
+  "loses": "Rates jump, and price moves wipe out the expected income.",
+  "data": "Yields for all bond maturities"
+ },
+ {
+  "id": "5.12",
+  "name": "Rolling down the yield curve",
+  "market": "Bonds",
+  "how": "Find where yields rise fastest as maturity gets longer. Buy medium-term or long-term bonds there, hold them as they age, sell them before maturity and buy new ones from the steepest part.",
+  "wins": "The curve stays steep, so ageing bonds gain value.",
+  "loses": "Rates rise, or the steep part of the curve becomes flat.",
+  "data": "Yields for all bond maturities"
+ },
+ {
+  "id": "5.13",
+  "name": "Yield curve flattener and steepener",
+  "market": "Bonds",
+  "how": "If you expect interest rates to rise, sell short-term bonds and buy long-term bonds of the same issuer. If you expect rates to fall, do the opposite. Match both sides' rate sensitivity.",
+  "wins": "The gap between long and short yields moves the way you expected.",
+  "loses": "The gap moves the other way, or the two sides are mismatched.",
+  "data": "Two yields and durations, one issuer"
+ },
+ {
+  "id": "5.14",
+  "name": "CDS basis arbitrage",
+  "market": "Bonds",
+  "how": "A credit default swap (CDS) is insurance against a bond default. When that insurance costs less than the bond's extra yield over a risk-free rate, buy both the bond and the insurance.",
+  "wins": "The bond's extra yield stays above insurance and borrowing costs.",
+  "loses": "Borrowing gets expensive, the insurer fails, or you must sell early.",
+  "data": "CDS prices, bond yields, borrowing rates"
+ },
+ {
+  "id": "5.15",
+  "name": "Swap spread arbitrage",
+  "market": "Bonds",
+  "how": "Enter a swap that pays you a fixed rate while you pay a floating rate, and sell short a Treasury bond of the same maturity. Reverse both sides if you expect rising floating rates.",
+  "wins": "In the first version, the floating rate falls against the repo (borrowing) rate.",
+  "loses": "In the first version, the floating rate rises against the repo rate.",
+  "data": "Swap, Treasury, floating and repo rates"
+ },
+ {
+  "id": "6.2",
+  "name": "Index cash and carry",
+  "market": "Indexes",
+  "how": "Work out the fair futures price from the index, interest rates and dividends. If the real futures price is higher, sell futures and buy the index stocks. If it is lower, do the opposite.",
+  "wins": "The price gap is bigger than your costs and then closes.",
+  "loses": "Faster traders take the gap, or trading costs exceed it.",
+  "data": "Index, futures, dividends, interest rates"
+ },
+ {
+  "id": "6.3",
+  "name": "Dispersion trading",
+  "market": "Indexes",
+  "how": "Sell a straddle (a call plus a put) on an index, and buy straddles on its member stocks. Use options near the current price with about one month left, and hold to expiry.",
+  "wins": "Individual stocks move a lot while the index stays fairly calm.",
+  "loses": "All stocks move together, so the index swings more than expected.",
+  "data": "Index and stock options, stock returns"
+ },
+ {
+  "id": "6.3.1",
+  "name": "Dispersion trading with fewer stocks",
+  "market": "Indexes",
+  "how": "Sell a straddle (a call plus a put) on the index, but buy straddles on only some members. For the S&P 500, choose about 100 stocks with the smallest company-specific risk.",
+  "wins": "The chosen stocks move a lot while the index stays calm.",
+  "loses": "Stocks move together, or the smaller group stops following the index.",
+  "data": "Options prices, one year of returns"
+ },
+ {
+  "id": "6.4",
+  "name": "Index ETF arbitrage",
+  "market": "Indexes",
+  "how": "Watch two funds tracking the same index, such as SPY and IVV. When one can be sold about 0.2% above the other's buying price, sell it and buy the other. Close when prices meet.",
+  "wins": "The two prices meet again after your orders are filled.",
+  "loses": "Orders fill slowly, and price slippage or fees exceed the small gap.",
+  "data": "Live bid and ask quotes"
+ },
+ {
+  "id": "6.5",
+  "name": "Volatility targeting",
+  "market": "Indexes",
+  "how": "Divide your target volatility (size of price swings) by the index's expected volatility. Put that share in the index and the rest in Treasury bonds. Adjust weekly, monthly, or after a large change.",
+  "wins": "The index rises calmly, so you hold a large share of it.",
+  "loses": "The index drops suddenly from calm, or rebounds while you hold little.",
+  "data": "Index prices, expected volatility, Treasury yield"
+ },
+ {
+  "id": "7.2",
+  "name": "VIX futures basis",
+  "market": "Volatility",
+  "how": "Take the nearest VIX future minus the VIX index, and divide by trading days left, at least ten. Sell the future above 0.10 and exit below 0.05. Buy below -0.10 and exit above -0.05.",
+  "wins": "The future drifts toward the index while the index stays calm.",
+  "loses": "Volatility jumps while you are short, or collapses while you are long.",
+  "data": "VIX index and futures prices"
+ },
+ {
+  "id": "7.3",
+  "name": "Volatility carry with VXX and VXZ",
+  "market": "Volatility",
+  "how": "VXX holds short-term VIX futures and usually loses value as it renews them. Sell VXX short and buy VXZ, which holds four to seven month futures. Past returns set the hedge size.",
+  "wins": "Markets stay calm, and VXX loses value faster than VXZ.",
+  "loses": "Fear spikes, and VXX jumps much more than VXZ.",
+  "data": "VXX and VXZ price history"
+ },
+ {
+  "id": "7.3.1",
+  "name": "VXX hedged with VIX futures",
+  "market": "Volatility",
+  "how": "Sell the VXX note short, and buy a basket of VIX futures with about four to seven months left. Past returns set the weight of each future. Rebalance monthly or more often.",
+  "wins": "VXX loses value faster than the basket of longer futures.",
+  "loses": "Volatility spikes, and VXX rises more than the basket.",
+  "data": "VXX and VIX futures history"
+ },
+ {
+  "id": "7.4",
+  "name": "Volatility risk premium",
+  "market": "Volatility",
+  "how": "Compare the VIX at the start of the month with the S&P 500's actual volatility this month. If the VIX is higher, sell S&P 500 straddles (a call plus a put).",
+  "wins": "The market moves sideways, and the options sold lose value.",
+  "loses": "The market falls sharply, and volatility jumps. Losses can be very large.",
+  "data": "VIX, S&P 500 options and returns"
+ },
+ {
+  "id": "7.4.1",
+  "name": "Volatility risk premium with hedging",
+  "market": "Volatility",
+  "how": "Sell a straddle (a call plus a put) on the S&P 500. Then buy the index when it rises and sell it when it falls, so that small moves do not hurt you.",
+  "wins": "The options lose value over time faster than the hedging costs you.",
+  "loses": "The index moves far from the strike, and hedging costs too much.",
+  "data": "S&P 500 options and live prices"
+ },
+ {
+  "id": "7.5",
+  "name": "Volatility skew with a long combo",
+  "market": "Volatility",
+  "how": "Puts below the current price usually cost more than calls equally far above it. Sell the expensive put and buy the cheaper call. This is also a bet that the price will rise.",
+  "wins": "The price rises above the call strike, or stays above the put strike.",
+  "loses": "The price falls below the put strike minus the net premium received.",
+  "data": "Option prices at several strikes"
+ },
+ {
+  "id": "7.6",
+  "name": "Variance swaps",
+  "market": "Volatility",
+  "how": "A variance swap pays the difference between actual variance (squared volatility) and a level agreed in advance. Buy it if you expect bigger swings than agreed, or sell it if you expect smaller ones.",
+  "wins": "For a buyer, actual price swings are larger than the agreed level.",
+  "loses": "For a buyer, swings are smaller. A seller loses heavily in crashes.",
+  "data": "Variance swap quotes, daily prices"
+ },
+ {
+  "id": "11.2",
+  "name": "Equity tranche hedged with an index",
+  "market": "Structured credit",
+  "how": "Buy the riskiest slice of a credit pool, which absorbs the first losses and pays the highest premium. Sell a credit index against it, sized by how both react to credit spread changes.",
+  "wins": "Few borrowers default, and premiums received exceed premiums paid.",
+  "loses": "Defaults hit the pool, because your slice takes the first losses.",
+  "data": "Slice prices, index spreads, default model"
+ },
+ {
+  "id": "11.3",
+  "name": "Senior tranche hedged with an index",
+  "market": "Structured credit",
+  "how": "Sell a safer slice of a credit pool, which means that you pay a small premium for protection. Buy the credit index, which pays you more. Size it so that small spread changes cancel.",
+  "wins": "Few borrowers default, and the index pays more than the slice costs.",
+  "loses": "Defaults hit the index but do not reach the safer slice.",
+  "data": "Slice prices, index spreads, default model"
+ },
+ {
+  "id": "11.4",
+  "name": "Low tranche hedged with a high tranche",
+  "market": "Structured credit",
+  "how": "Buy a risky slice of a credit pool, which pays a high premium. Sell a safer slice of the pool as a hedge, sized by how each one reacts to credit spread changes.",
+  "wins": "Defaults stay low, and you keep the difference between the two premiums.",
+  "loses": "Defaults hit the risky slice, while the safer slice barely reacts.",
+  "data": "Slice prices and a default model"
+ },
+ {
+  "id": "11.5",
+  "name": "Tranche hedged with a single CDS",
+  "market": "Structured credit",
+  "how": "Buy a risky slice of a credit pool. As a hedge, buy default insurance (a CDS) on one company, with a premium lower than the slice pays. Size it by sensitivity to credit spreads.",
+  "wins": "Defaults stay low, and the slice pays more than the insurance costs.",
+  "loses": "Companies that you did not insure default and damage the slice.",
+  "data": "Slice prices, CDS spreads, default model"
+ },
+ {
+  "id": "11.6",
+  "name": "CDO curve trade",
+  "market": "Structured credit",
+  "how": "Trade two maturities of a credit pool slice. If you expect the gap between long and short spreads to shrink, sell the short-term slice and buy the long-term one. Otherwise, do the opposite.",
+  "wins": "The gap between long and short credit spreads moves as you expected.",
+  "loses": "The gap moves the other way, or defaults hit the slice you own.",
+  "data": "Slice spreads for several maturities"
+ },
+ {
+  "id": "11.7",
+  "name": "Mortgage-backed securities",
+  "market": "Structured credit",
+  "how": "Buy a security that passes on homeowners' mortgage payments, and hedge its interest rate risk with swaps. Use past data to estimate how its price reacts to the five-year swap rate.",
+  "wins": "Rates stay steady, and mortgage income exceeds the cost of the hedge.",
+  "loses": "Rates fall and owners repay early, or rates jump beyond the hedge.",
+  "data": "Mortgage security prices, five-year swap rates"
+ },
+ {
+  "id": "12.1",
+  "name": "Convertible bond arbitrage",
+  "market": "Convertible bonds",
+  "how": "Buy a newly issued convertible bond, which can be swapped for shares, and sell short some of those shares. An option model sets the number. Adjust it daily, and hold six to twelve months.",
+  "wins": "The bond was issued too cheap and moves toward its fair price.",
+  "loses": "The company's credit worsens, or borrowing the shares becomes expensive.",
+  "data": "Bond terms, share prices, option model"
+ },
+ {
+  "id": "12.2",
+  "name": "Convertible option-adjusted spread",
+  "market": "Convertible bonds",
+  "how": "Take two convertible bonds of one company. Compare their extra yields after removing the value of the right to convert into shares. Buy the one with more and sell the one with less.",
+  "wins": "The two extra yields move closer together.",
+  "loses": "The two extra yields move further apart, or trading costs are high.",
+  "data": "Convertible prices, Treasury yields, option model"
+ },
+ {
+  "id": "14.1",
+  "name": "Inflation swaps",
+  "market": "Inflation, weather, energy",
+  "how": "Buy an inflation swap: you pay a fixed rate and receive actual inflation, usually measured by the consumer price index. Sell the swap instead if you expect inflation below the fixed rate.",
+  "wins": "For a buyer, actual inflation is higher than the agreed fixed rate.",
+  "loses": "For a buyer, actual inflation is lower than the agreed fixed rate.",
+  "data": "Consumer price index, swap rates"
+ },
+ {
+  "id": "14.2",
+  "name": "TIPS and Treasury arbitrage",
+  "market": "Inflation, weather, energy",
+  "how": "Sell short a normal Treasury bond. Buy an inflation-protected one (TIPS) of the same maturity, and sell inflation swaps that turn its payments into fixed ones. The package often costs less than the bond.",
+  "wins": "The price difference is bigger than all costs, and you hold to maturity.",
+  "loses": "The difference grows and forces an early exit, or borrowing costs rise.",
+  "data": "Treasury, TIPS and swap prices"
+ },
+ {
+  "id": "14.3",
+  "name": "Weather demand hedge",
+  "market": "Inflation, weather, energy",
+  "how": "Weather futures add up daily degrees above or below 65°F. If warm winters hurt your sales, sell heating-degree futures or buy puts on them. If hot summers raise your costs, buy cooling-degree futures.",
+  "wins": "Bad weather hurts your business, and the hedge pays you.",
+  "loses": "The weather is good for business, so the hedge itself loses money.",
+  "data": "Daily temperatures and your sales history"
+ },
+ {
+  "id": "14.4",
+  "name": "Spark spread",
+  "market": "Inflation, weather, energy",
+  "how": "The spark spread is the electricity price minus the cost of gas burned to make it. Sell electricity futures and buy matching gas futures. The plant's fuel use per megawatt hour sets the ratio.",
+  "wins": "Electricity gets cheaper compared with the gas needed to make it.",
+  "loses": "Electricity gets more expensive compared with gas.",
+  "data": "Power and gas futures, plant efficiency"
+ },
+ {
+  "id": "18.2",
+  "name": "Bitcoin neural network",
+  "market": "Crypto",
+  "how": "Train a neural network on Bitcoin's returns, moving averages, volatility and RSI (a momentum measure), perhaps every 15 minutes. Buy when the top return group is most likely, and sell when the bottom is.",
+  "wins": "Patterns from the training data repeat in new data.",
+  "loses": "The model memorized noise, or frequent trading fees exceed the gains.",
+  "data": "Intraday Bitcoin prices"
+ },
+ {
+  "id": "18.3",
+  "name": "Bitcoin tweet sentiment",
+  "market": "Crypto",
+  "how": "Collect tweets that contain chosen keywords, and remove duplicates and filler words. A simple probability model (naive Bayes) learns which words came before rises or falls. Buy or sell Bitcoin on its forecast.",
+  "wins": "Words in tweets really do come before price moves.",
+  "loses": "Bots flood the feed, or prices move before you can trade.",
+  "data": "Tweets and Bitcoin prices"
+ },
+ {
+  "id": "19.2",
+  "name": "Macro momentum",
+  "market": "Global macro",
+  "how": "Rank countries by one-year changes in growth and inflation, trade, interest rates and stock market mood. Buy the stock indexes of the top tenth and sell the bottom tenth. Hold three to six months.",
+  "wins": "Markets react slowly, and prices keep following the economic news.",
+  "loses": "The economy turns suddenly, or prices already included the news.",
+  "data": "Country economic data and index prices"
+ },
+ {
+  "id": "19.3",
+  "name": "Commodity inflation hedge",
+  "market": "Global macro",
+  "how": "Subtract core inflation, which leaves out volatile items, from headline inflation, and divide by headline inflation. Put that share of your portfolio, between 0% and 100%, into a basket of commodities.",
+  "wins": "Higher commodity prices keep spreading into general inflation.",
+  "loses": "Commodity prices fall soon after inflation data tells you to buy.",
+  "data": "Yearly headline and core inflation"
+ },
+ {
+  "id": "19.4",
+  "name": "Global government bonds",
+  "market": "Global macro",
+  "how": "Score countries' government bonds on growth, inflation, default risk, real interest rates, value and price trend. Buy the best-scoring group and sell the worst, usually through country bond funds.",
+  "wins": "Bonds with better scores do better than bonds with worse scores.",
+  "loses": "A crisis or a central bank surprise turns the ranking upside down.",
+  "data": "Country economic data, bond fund prices"
+ },
+ {
+  "id": "19.5",
+  "name": "Trading on economic announcements",
+  "market": "Global macro",
+  "how": "Put 100% in stocks, through a fund or futures, on days with major announcements such as Federal Reserve rate decisions. On all other days, hold 100% in Treasury bonds.",
+  "wins": "Stocks rise on announcement days, as they often did in past studies.",
+  "loses": "The announcement disappoints, or trading costs take the small gain.",
+  "data": "Announcement calendar, stock fund prices"
+ }
+]

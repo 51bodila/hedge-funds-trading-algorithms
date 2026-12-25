@@ -1,0 +1,253 @@
+number,id,name,market,idea,code
+1,formula-1,Formula 1,Price and volume,"Look at the last 5 days for the strongest price, or the wildest swings after a fall. Buy the tickers where that day was most recent.",algos.alpha101.alpha_001
+2,formula-2,Formula 2,Price and volume,Volume growth and the daily move usually go together. Buy when they have moved in opposite directions for 6 days.,algos.alpha101.alpha_002
+3,formula-3,Formula 3,Price and volume,"Buy when the open price and the volume have moved in opposite directions for 10 days, compared with other tickers.",algos.alpha101.alpha_003
+4,formula-4,Formula 4,Price and volume,Buy tickers whose daily low is weak compared with their own last 9 days.,algos.alpha101.alpha_004
+5,formula-5,Formula 5,Price and volume,Buy tickers that open below their 10-day average price and close below the average price of the day.,algos.alpha101.alpha_005
+6,formula-6,Formula 6,Price and volume,Buy when the open price and the volume have moved in opposite directions for 10 days.,algos.alpha101.alpha_006
+7,formula-7,Formula 7,Price and volume,"When volume is above its 20-day average, bet against the 7-day move, more strongly if that move was unusually big.",algos.alpha101.alpha_007
+8,formula-8,Formula 8,Price and volume,Buy when the product of recent opens and recent returns has dropped compared with 10 days ago.,algos.alpha101.alpha_008
+9,formula-9,Formula 9,Price and volume,Follow today's move if the last 5 days all went the same way. Otherwise bet against it.,algos.alpha101.alpha_009
+10,formula-10,Formula 10,Price and volume,Follow today's move if the last 4 days all went the same way. Otherwise bet against it. Then compare with other tickers.,algos.alpha101.alpha_010
+11,formula-11,Formula 11,Price and volume,Buy when the gap between the average price and the close was extreme in the last 3 days and volume is rising.,algos.alpha101.alpha_011
+12,formula-12,Formula 12,Price and volume,Bet against today's move if volume grew. Follow it if volume fell.,algos.alpha101.alpha_012
+13,formula-13,Formula 13,Price and volume,Buy when the close and the volume have moved in opposite directions for 5 days.,algos.alpha101.alpha_013
+14,formula-14,Formula 14,Price and volume,Buy when returns have slowed down over 3 days while the open price and the volume move together.,algos.alpha101.alpha_014
+15,formula-15,Formula 15,Price and volume,Buy when the daily high and the volume have moved in opposite directions over the last few days.,algos.alpha101.alpha_015
+16,formula-16,Formula 16,Price and volume,Buy when the daily high and the volume have moved in opposite directions for 5 days.,algos.alpha101.alpha_016
+17,formula-17,Formula 17,Price and volume,Sell tickers near a 10-day high whose rise is speeding up on unusually high volume.,algos.alpha101.alpha_017
+18,formula-18,Formula 18,Price and volume,Buy after calm days that closed below the open.,algos.alpha101.alpha_018
+19,formula-19,Formula 19,Price and volume,"Bet against the move of the last 7 days, most strongly in last year's winners.",algos.alpha101.alpha_019
+20,formula-20,Formula 20,Price and volume,"Buy tickers that open low compared with yesterday's high, close and low.",algos.alpha101.alpha_020
+21,formula-21,Formula 21,Price and volume,"Compare the 2-day average with the normal 8-day range. Sell above it, buy below it, and inside it buy only when volume is normal or higher.",algos.alpha101.alpha_021
+22,formula-22,Formula 22,Price and volume,"Buy when the link between daily highs and volume has weakened over 5 days, more so for jumpy tickers.",algos.alpha101.alpha_022
+23,formula-23,Formula 23,Price and volume,"If today's high is above its 20-day average, bet against the 2-day rise of the high. Otherwise do nothing.",algos.alpha101.alpha_023
+24,formula-24,Formula 24,Price and volume,"If the 100-day average has barely grown, sell tickers far above their 100-day low. Otherwise bet against the 3-day move.",algos.alpha101.alpha_024
+25,formula-25,Formula 25,Price and volume,Buy heavily traded tickers that fell today and closed well below the high of the day.,algos.alpha101.alpha_025
+26,formula-26,Formula 26,Price and volume,Avoid tickers whose volume and daily highs have just climbed together.,algos.alpha101.alpha_026
+27,formula-27,Formula 27,Price and volume,Sell when volume and average price have been rising together. Buy when they have not.,algos.alpha101.alpha_027
+28,formula-28,Formula 28,Price and volume,"Buy when the close is below the middle of the day's range, adjusted by how volume follows the lows.",algos.alpha101.alpha_028
+29,formula-29,Formula 29,Price and volume,Mix the losers of the last 5 days with tickers that had an unusually bad day 6 days ago.,algos.alpha101.alpha_029
+30,formula-30,Formula 30,Price and volume,"Buy when the last 3 daily moves were mostly down, weighted by how much of the monthly volume came this week.",algos.alpha101.alpha_030
+31,formula-31,Formula 31,Price and volume,"Buy the losers of the last 10 days and of the last 3 days, adjusted by how volume follows the lows.",algos.alpha101.alpha_031
+32,formula-32,Formula 32,Price and volume,"Buy tickers below their 7-day average, plus tickers with a strong 230-day link between today's price and the close of 5 days ago.",algos.alpha101.alpha_032
+33,formula-33,Formula 33,Price and volume,Buy tickers that closed below their open.,algos.alpha101.alpha_033
+34,formula-34,Formula 34,Price and volume,Buy tickers that have calmed down in the last 2 days and fell today.,algos.alpha101.alpha_034
+35,formula-35,Formula 35,Price and volume,Buy when volume is unusually high while price and returns are low compared with their own recent history.,algos.alpha101.alpha_035
+36,formula-36,Formula 36,Price and volume,"A weighted mix of five signals: open-to-close moves, volume, returns from 6 days ago, average price and the 200-day average.",algos.alpha101.alpha_036
+37,formula-37,Formula 37,Price and volume,Combine a 200-day link between the previous open-to-close move and the price with today's move from open to close.,algos.alpha101.alpha_037
+38,formula-38,Formula 38,Price and volume,Sell tickers near a 10-day high that closed above their open.,algos.alpha101.alpha_038
+39,formula-39,Formula 39,Price and volume,"Bet against the 7-day move when volume is not high, most strongly in last year's winners.",algos.alpha101.alpha_039
+40,formula-40,Formula 40,Price and volume,Sell tickers whose daily highs jump around and rise together with volume.,algos.alpha101.alpha_040
+41,formula-41,Formula 41,Price and volume,Buy when the middle of the day's range is above the average traded price.,algos.alpha101.alpha_041
+42,formula-42,Formula 42,Price and volume,"Buy when the close is below the average price of the day, more so for tickers with a low price.",algos.alpha101.alpha_042
+43,formula-43,Formula 43,Price and volume,Buy the losers of the last 7 days when their volume is unusually high.,algos.alpha101.alpha_043
+44,formula-44,Formula 44,Price and volume,Buy when the daily high has moved against the volume for 5 days.,algos.alpha101.alpha_044
+45,formula-45,Formula 45,Price and volume,"Sell when the short average, the long average and volume all rise together.",algos.alpha101.alpha_045
+46,formula-46,Formula 46,Price and volume,"If the price has just turned up sharply, sell. If a rise is fading, buy. Otherwise bet against today's move.",algos.alpha101.alpha_046
+47,formula-47,Formula 47,Price and volume,"Buy low-priced tickers on high volume that closed under the high of the day, and losers of the last 5 days.",algos.alpha101.alpha_047
+48,formula-48,Formula 48,Price and volume,"Learn each ticker's one-day habit over 250 days: follow today's move if its moves usually continue, or bet against it if they usually reverse.",algos.alpha101.alpha_048
+49,formula-49,Formula 49,Price and volume,Buy when a rise has clearly slowed down. Otherwise bet against today's move.,algos.alpha101.alpha_049
+50,formula-50,Formula 50,Price and volume,Sell when volume and average price have been rising together over the last 5 days.,algos.alpha101.alpha_050
+51,formula-51,Formula 51,Price and volume,"The same idea as formula 49 with a lower threshold, so it buys sooner.",algos.alpha101.alpha_051
+52,formula-52,Formula 52,Price and volume,Buy last year's winners that have just made a lower 5-day low on high volume.,algos.alpha101.alpha_052
+53,formula-53,Formula 53,Price and volume,"Buy when the close has moved toward the low of the day, compared with 9 days ago.",algos.alpha101.alpha_053
+54,formula-54,Formula 54,Price and volume,Buy tickers that closed near the low of the day.,algos.alpha101.alpha_054
+55,formula-55,Formula 55,Price and volume,Buy when the price's place inside its 12-day range has moved against the volume.,algos.alpha101.alpha_055
+56,formula-56,Formula 56,Price and volume,Sell big companies that rose today after a strong stretch.,algos.alpha101.alpha_056
+57,formula-57,Formula 57,Price and volume,"Buy when the close is below the average price of the day, more so if the 30-day high is old.",algos.alpha101.alpha_057
+58,formula-58,Formula 58,Price and volume,Buy when the sector-adjusted price and the volume have stopped moving together.,algos.alpha101.alpha_058
+59,formula-59,Formula 59,Price and volume,"The same idea as formula 58, compared inside industries and over longer windows.",algos.alpha101.alpha_059
+60,formula-60,Formula 60,Price and volume,Buy tickers that closed near the low on high volume and had their 10-day high recently.,algos.alpha101.alpha_060
+61,formula-61,Formula 61,Price and volume,Buy when the price is closer to its 16-day low than its link with long-term volume suggests.,algos.alpha101.alpha_061
+62,formula-62,Formula 62,Price and volume,Sell when price and volume are weakly linked while the open sits low in the day's range.,algos.alpha101.alpha_062
+63,formula-63,Formula 63,Price and volume,"Bet against 2-day gains inside an industry, unless price and long-term volume rise together.",algos.alpha101.alpha_063
+64,formula-64,Formula 64,Price and volume,Sell when the price has risen for 3 days without support from volume.,algos.alpha101.alpha_064
+65,formula-65,Formula 65,Price and volume,Sell when the open is far above its 13-day low without support from volume.,algos.alpha101.alpha_065
+66,formula-66,Formula 66,Price and volume,"Bet against a 3-day rise of the average price, adjusted by where the open and the low sit in the day's range.",algos.alpha101.alpha_066
+67,formula-67,Formula 67,Price and volume,"Sell tickers whose high has just jumped, adjusted by the link between price and volume in their sector.",algos.alpha101.alpha_067
+68,formula-68,Formula 68,Price and volume,Sell when today's rise is stronger than the link between daily highs and volume.,algos.alpha101.alpha_068
+69,formula-69,Formula 69,Price and volume,"Sell after a strong 2-day jump inside an industry, adjusted by the link between price and volume.",algos.alpha101.alpha_069
+70,formula-70,Formula 70,Price and volume,"Bet against today's rise of the average price, adjusted by the link between price and 50-day volume.",algos.alpha101.alpha_070
+71,formula-71,Formula 71,Price and volume,"Buy when price and long-term volume rise together, or when the open and the low sit above the average price.",algos.alpha101.alpha_071
+72,formula-72,Formula 72,Price and volume,Buy when the price follows its 40-day volume more than today's volume.,algos.alpha101.alpha_072
+73,formula-73,Formula 73,Price and volume,"Sell after a 4-day rise of the average price, or after a sharp 2-day drop of the open and the low.",algos.alpha101.alpha_073
+74,formula-74,Formula 74,Price and volume,Sell when the price follows today's volume more than its monthly volume.,algos.alpha101.alpha_074
+75,formula-75,Formula 75,Price and volume,Buy when the price follows its 50-day volume more than the volume of the last 4 days.,algos.alpha101.alpha_075
+76,formula-76,Formula 76,Price and volume,"Sell steady daily risers, or tickers whose sector-adjusted lows rise together with volume.",algos.alpha101.alpha_076
+77,formula-77,Formula 77,Price and volume,Buy when the middle of the day is above the average price and price rises with volume. Both must agree.,algos.alpha101.alpha_077
+78,formula-78,Formula 78,Price and volume,"Buy when the price follows its 40-day volume, adjusted by the 5-day link between price and volume.",algos.alpha101.alpha_078
+79,formula-79,Formula 79,Price and volume,Buy when the sector-adjusted rise is still small compared with the link between price and long-term volume.,algos.alpha101.alpha_079
+80,formula-80,Formula 80,Price and volume,"Sell after a 4-day rise inside an industry, adjusted by the link between daily highs and volume.",algos.alpha101.alpha_080
+81,formula-81,Formula 81,Price and volume,Sell when the price follows today's volume more than its volume over the last 50 days.,algos.alpha101.alpha_081
+82,formula-82,Formula 82,Price and volume,Sell when opens keep rising and sector-adjusted volume rises with them.,algos.alpha101.alpha_082
+83,formula-83,Formula 83,Price and volume,"Buy when the close is below the average price on high volume, two days after a wide trading range.",algos.alpha101.alpha_083
+84,formula-84,Formula 84,Price and volume,"Compare the price with its 15-day high, then use the 4-day price change as a power. It is very sensitive to how big the price number is.",algos.alpha101.alpha_084
+85,formula-85,Formula 85,Price and volume,"Buy when the price follows its monthly volume, adjusted by the short-term link between price and volume.",algos.alpha101.alpha_085
+86,formula-86,Formula 86,Price and volume,Sell when the close is well above the average price without support from volume.,algos.alpha101.alpha_086
+87,formula-87,Formula 87,Price and volume,"Sell after a fresh daily rise, or when the price has become tied to the volume of its industry.",algos.alpha101.alpha_087
+88,formula-88,Formula 88,Price and volume,"Buy when opens and lows look strong compared with highs and closes, and the price follows volume.",algos.alpha101.alpha_088
+89,formula-89,Formula 89,Price and volume,Buy when the lows follow volume while the price has been falling compared with its industry.,algos.alpha101.alpha_089
+90,formula-90,Formula 90,Price and volume,"Sell tickers at their 4-day high, adjusted by the link between lows and volume.",algos.alpha101.alpha_090
+91,formula-91,Formula 91,Price and volume,Buy when the price follows its monthly volume but not the volume of the last days.,algos.alpha101.alpha_091
+92,formula-92,Formula 92,Price and volume,Buy after several weak closes if the lows still follow volume.,algos.alpha101.alpha_092
+93,formula-93,Formula 93,Price and volume,Buy when the industry-adjusted price follows long-term volume and the price has fallen lately.,algos.alpha101.alpha_093
+94,formula-94,Formula 94,Price and volume,"Sell tickers far above their 11-day low, adjusted by the link between price and 60-day volume.",algos.alpha101.alpha_094
+95,formula-95,Formula 95,Price and volume,Buy when the open is near its 12-day low while the price still follows volume.,algos.alpha101.alpha_095
+96,formula-96,Formula 96,Price and volume,Sell when price and volume have just started to rise together.,algos.alpha101.alpha_096
+97,formula-97,Formula 97,Price and volume,"Bet against steady rises inside an industry, unless the lows follow volume.",algos.alpha101.alpha_097
+98,formula-98,Formula 98,Price and volume,"Buy when the price follows its weekly volume, minus how recently the link between open and volume was weakest.",algos.alpha101.alpha_098
+99,formula-99,Formula 99,Price and volume,Sell when the lows follow today's volume more than the price follows its 60-day volume.,algos.alpha101.alpha_099
+100,formula-100,Formula 100,Price and volume,"Buy tickers that closed near the low on high volume, compared only with peers from the same industry.",algos.alpha101.alpha_100
+101,formula-101,Formula 101,Price and volume,"Buy tickers that closed above their open, measured against the range of the day.",algos.alpha101.alpha_101
+102,strategy-2.2,Covered call,Options,"You own the stock and sell a call (right to buy) on it, usually at a higher price, to collect a fee.",algos.options.STRATEGIES['2.2']
+103,strategy-2.3,Covered put,Options,"You sell borrowed stock and also sell a put (right to sell), usually at a lower price, to collect a fee.",algos.options.STRATEGIES['2.3']
+104,strategy-2.4,Protective put,Options,You own the stock and buy a put (right to sell) that works as insurance against a fall.,algos.options.STRATEGIES['2.4']
+105,strategy-2.5,Protective call,Options,You sell borrowed stock and buy a call (right to buy) that works as insurance against a rise.,algos.options.STRATEGIES['2.5']
+106,strategy-2.6,Bull call spread,Options,You buy a call (right to buy) near today's price and sell another call at a higher price to cut the cost.,algos.options.STRATEGIES['2.6']
+107,strategy-2.7,Bull put spread,Options,You sell a put (right to sell) below today's price and buy a cheaper put at an even lower price as protection.,algos.options.STRATEGIES['2.7']
+108,strategy-2.8,Bear call spread,Options,You sell a call (right to buy) above today's price and buy a cheaper call at an even higher price as protection.,algos.options.STRATEGIES['2.8']
+109,strategy-2.9,Bear put spread,Options,You buy a put (right to sell) near today's price and sell another put at a lower price to cut the cost.,algos.options.STRATEGIES['2.9']
+110,strategy-2.10,Long synthetic forward,Options,"You buy a call (right to buy) and sell a put (right to sell) at the same price, which copies owning the stock.",algos.options.STRATEGIES['2.10']
+111,strategy-2.11,Short synthetic forward,Options,"You buy a put (right to sell) and sell a call (right to buy) at the same price, which copies betting against the stock.",algos.options.STRATEGIES['2.11']
+112,strategy-2.12,Long risk reversal,Options,You buy a call (right to buy) above today's price and sell a put (right to sell) below it to help pay for the call.,algos.options.STRATEGIES['2.12']
+113,strategy-2.13,Short risk reversal,Options,You buy a put (right to sell) below today's price and sell a call (right to buy) above it to help pay for the put.,algos.options.STRATEGIES['2.13']
+114,strategy-2.14,Bull call ladder,Options,You buy one call (right to buy) near today's price and sell two calls at two higher prices to reduce the cost.,algos.options.STRATEGIES['2.14']
+115,strategy-2.15,Bull put ladder,Options,You sell one put (right to sell) near today's price and buy two puts at two lower prices.,algos.options.STRATEGIES['2.15']
+116,strategy-2.16,Bear call ladder,Options,You sell one call (right to buy) near today's price and buy two calls at two higher prices.,algos.options.STRATEGIES['2.16']
+117,strategy-2.17,Bear put ladder,Options,You buy one put (right to sell) near today's price and sell two puts at two lower prices to reduce the cost.,algos.options.STRATEGIES['2.17']
+118,strategy-2.18,Calendar call spread,Options,You buy a call (right to buy) that expires later and sell a call at the same price that expires sooner.,algos.options.STRATEGIES['2.18']
+119,strategy-2.19,Calendar put spread,Options,You buy a put (right to sell) that expires later and sell a put at the same price that expires sooner.,algos.options.STRATEGIES['2.19']
+120,strategy-2.20,Diagonal call spread,Options,You buy a later-expiring call (right to buy) far below today's price and sell a sooner-expiring call above today's price.,algos.options.STRATEGIES['2.20']
+121,strategy-2.21,Diagonal put spread,Options,You buy a later-expiring put (right to sell) far above today's price and sell a sooner-expiring put below today's price.,algos.options.STRATEGIES['2.21']
+122,strategy-2.22,Long straddle,Options,"You buy a call (right to buy) and a put (right to sell) at the same price, near today's stock price.",algos.options.STRATEGIES['2.22']
+123,strategy-2.23,Long strangle,Options,"You buy a call (right to buy) above today's price and a put (right to sell) below it, which costs less than a straddle.",algos.options.STRATEGIES['2.23']
+124,strategy-2.24,Long guts,Options,"You buy a call (right to buy) below today's price and a put (right to sell) above it, so both already have value.",algos.options.STRATEGIES['2.24']
+125,strategy-2.25,Short straddle,Options,"You sell a call (right to buy) and a put (right to sell) at the same price, near today's stock price, to collect both fees.",algos.options.STRATEGIES['2.25']
+126,strategy-2.26,Short strangle,Options,You sell a call (right to buy) above today's price and a put (right to sell) below it to collect both fees.,algos.options.STRATEGIES['2.26']
+127,strategy-2.27,Short guts,Options,You sell a call (right to buy) below today's price and a put (right to sell) above it to collect two larger fees.,algos.options.STRATEGIES['2.27']
+128,strategy-2.28,Long call synthetic straddle,Options,"You sell borrowed stock and buy two of the same call (right to buy) near today's price, which copies a long straddle.",algos.options.STRATEGIES['2.28']
+129,strategy-2.29,Long put synthetic straddle,Options,"You buy the stock and two of the same put (right to sell) near today's price, which copies a long straddle.",algos.options.STRATEGIES['2.29']
+130,strategy-2.30,Short call synthetic straddle,Options,"You buy the stock and sell two of the same call (right to buy) near today's price, which copies a short straddle.",algos.options.STRATEGIES['2.30']
+131,strategy-2.31,Short put synthetic straddle,Options,"You sell borrowed stock and sell two of the same put (right to sell) near today's price, which copies a short straddle.",algos.options.STRATEGIES['2.31']
+132,strategy-2.32,Covered short straddle,Options,You own the stock and sell both a call (right to buy) and a put (right to sell) at the same price to collect two fees.,algos.options.STRATEGIES['2.32']
+133,strategy-2.33,Covered short strangle,Options,"You own the stock, sell a call (right to buy) above today's price and sell a put (right to sell) below it.",algos.options.STRATEGIES['2.33']
+134,strategy-2.34,Strap,Options,You buy two of the same call (right to buy) and one put (right to sell) at one price near today's stock price.,algos.options.STRATEGIES['2.34']
+135,strategy-2.35,Strip,Options,You buy one call (right to buy) and two of the same put (right to sell) at one price near today's stock price.,algos.options.STRATEGIES['2.35']
+136,strategy-2.36,Call ratio backspread,Options,You sell one call (right to buy) near today's price and buy two calls at a higher price.,algos.options.STRATEGIES['2.36']
+137,strategy-2.37,Put ratio backspread,Options,You sell one put (right to sell) near today's price and buy two puts at a lower price.,algos.options.STRATEGIES['2.37']
+138,strategy-2.38,Ratio call spread,Options,You buy one call (right to buy) below today's price and sell two calls near today's price.,algos.options.STRATEGIES['2.38']
+139,strategy-2.39,Ratio put spread,Options,You buy one put (right to sell) above today's price and sell two puts near today's price.,algos.options.STRATEGIES['2.39']
+140,strategy-2.40,Long call butterfly,Options,"You buy one call (right to buy) below and one above today's price, and sell two calls exactly halfway between them.",algos.options.STRATEGIES['2.40']
+141,strategy-2.40.1,Modified call butterfly,Options,"You buy one call (right to buy) below and one above today's price, and sell two between them, closer to the upper one.",algos.options.STRATEGIES['2.40.1']
+142,strategy-2.41,Long put butterfly,Options,"You buy one put (right to sell) below and one above today's price, and sell two puts exactly halfway between them.",algos.options.STRATEGIES['2.41']
+143,strategy-2.41.1,Modified put butterfly,Options,"You buy one put (right to sell) below and one above today's price, and sell two between them, closer to the upper one.",algos.options.STRATEGIES['2.41.1']
+144,strategy-2.42,Short call butterfly,Options,"You sell one call (right to buy) below and one above today's price, and buy two calls exactly halfway between them.",algos.options.STRATEGIES['2.42']
+145,strategy-2.43,Short put butterfly,Options,"You sell one put (right to sell) below and one above today's price, and buy two puts exactly halfway between them.",algos.options.STRATEGIES['2.43']
+146,strategy-2.44,Long iron butterfly,Options,"You sell a call (right to buy) and a put (right to sell) near today's price, then buy a higher call and a lower put as protection.",algos.options.STRATEGIES['2.44']
+147,strategy-2.45,Short iron butterfly,Options,"You buy a call (right to buy) and a put (right to sell) near today's price, then sell a higher call and a lower put.",algos.options.STRATEGIES['2.45']
+148,strategy-2.46,Long call condor,Options,"At four rising prices, you buy the first call (right to buy), sell the second and third, and buy the fourth.",algos.options.STRATEGIES['2.46']
+149,strategy-2.47,Long put condor,Options,"At four rising prices, you buy the first put (right to sell), sell the second and third, and buy the fourth.",algos.options.STRATEGIES['2.47']
+150,strategy-2.48,Short call condor,Options,"At four rising prices, you sell the first call (right to buy), buy the second and third, and sell the fourth.",algos.options.STRATEGIES['2.48']
+151,strategy-2.49,Short put condor,Options,"At four rising prices, you sell the first put (right to sell), buy the second and third, and sell the fourth.",algos.options.STRATEGIES['2.49']
+152,strategy-2.50,Long iron condor,Options,"You sell a put (right to sell) below and a call (right to buy) above today's price, then buy a further put and call as protection.",algos.options.STRATEGIES['2.50']
+153,strategy-2.51,Short iron condor,Options,"You buy a put (right to sell) below and a call (right to buy) above today's price, then sell a further put and call.",algos.options.STRATEGIES['2.51']
+154,strategy-2.52,Long box,Options,"You buy a low call (right to buy) and a high put (right to sell), then sell a high call and a low put at the same prices.",algos.options.STRATEGIES['2.52']
+155,strategy-2.53,Collar,Options,"You own the stock, buy a put (right to sell) below today's price and sell a call (right to buy) above it to help pay.",algos.options.STRATEGIES['2.53']
+156,strategy-2.54,Bullish short seagull spread,Options,"You buy a call (right to buy) near today's price, then sell a higher call and a lower put (right to sell) to pay for it.",algos.options.STRATEGIES['2.54']
+157,strategy-2.55,Bearish long seagull spread,Options,"You buy a put (right to sell) below today's price, sell a call (right to buy) near it, and buy a higher call as protection.",algos.options.STRATEGIES['2.55']
+158,strategy-2.56,Bearish short seagull spread,Options,"You buy a put (right to sell) near today's price, then sell a lower put and a higher call (right to buy) to pay for it.",algos.options.STRATEGIES['2.56']
+159,strategy-2.57,Bullish long seagull spread,Options,"You buy a call (right to buy) above today's price, sell a put (right to sell) near it, and buy a lower put as protection.",algos.options.STRATEGIES['2.57']
+160,strategy-3.1,Price momentum,Stocks,"Rank stocks by their return over the past 12 months, skipping the latest month. Buy the top 10% and bet against the bottom 10%.",algos.rules.momentum
+161,strategy-3.2,Earnings momentum,Stocks,"Compare the latest quarterly profit per share with the one a year ago, divided by its usual variation over 8 quarters. Buy the top 10% and sell the bottom 10%.",
+162,strategy-3.3,Value,Stocks,Divide each company's book value (assets minus debts) by its market value. Buy the 10% that look cheapest and bet against the 10% that look most expensive.,
+163,strategy-3.4,Low volatility,Stocks,Measure how much each stock moved per day over the last 6 to 12 months. Buy the calmest 10% and bet against the jumpiest 10%.,algos.rules.low_volatility
+164,strategy-3.5,Implied volatility change,Stocks,"See how expected price swings in options changed last month. Buy stocks where they rose most in calls (bets on a rise), and sell where they rose most in puts (bets on a fall).",
+165,strategy-3.6,Multifactor portfolio,Stocks,"Score every stock on several measures, such as value and momentum, and average the ranks. Buy the best scores and sell the worst.",
+166,strategy-3.7,Residual momentum,Stocks,"Remove the part of each stock's return that comes from the market, company size and value, using 36 months. Rank what is left over 12 months, skipping the latest month.",
+167,strategy-3.8,Pairs trading,Stocks,"Find two stocks that usually move together. When one runs ahead of the other, sell the leader and buy the laggard for the same amount of dollars.",algos.rules.pairs_trading
+168,strategy-3.9,Mean reversion in one group,Stocks,"Take a group of similar stocks and compute the average recent return. Buy those below the average and sell those above it, with more money on bigger gaps.",algos.rules.mean_reversion
+169,strategy-3.9.1,Mean reversion in several groups,Stocks,"Split stocks into sectors. Inside each sector, buy the stocks that fell behind the sector average and sell the ones that ran ahead.",algos.rules.mean_reversion_cluster
+170,strategy-3.10,Mean reversion with weighted regression,Stocks,Remove sector and other shared risks from recent returns with a regression (a line fit) that trusts calm stocks more. Buy what fell too much and sell what rose too much.,
+171,strategy-3.11,Single moving average,Stocks,"Compute the average price of the last days. Hold the stock while its price is above that average, and sell or bet against it while the price is below.",algos.rules.single_moving_average
+172,strategy-3.12,Two moving averages,Stocks,"Compare the average price of the last 10 days with that of the last 30 days. Buy when the short average is above the long one, and sell when it is below.",algos.rules.two_moving_averages
+173,strategy-3.13,Three moving averages,Stocks,"Use averages of 3, 10 and 21 days. Buy when 3 is above 10 and 10 is above 21. Leave when the 3-day average falls to the 10-day one. Mirror this for falls.",algos.rules.three_moving_averages
+174,strategy-3.14,Support and resistance,Stocks,"Average yesterday's high, low and close to get a center. Buy above the center and take profit at the upper level. Sell below it and take profit at the lower level.",algos.rules.support_resistance
+175,strategy-3.15,Channel,Stocks,"Mark the highest and lowest price of the last days. Buy when the price touches the lowest, and sell when it touches the highest.",algos.rules.channel
+176,strategy-3.16,Merger arbitrage,Stocks,"After a takeover is announced, buy the company being bought. If payment is in shares, also bet against the buyer's shares in the agreed ratio.",
+177,strategy-3.17,Nearest neighbors,Stocks,"Find the past days whose price and volume looked most like today, and average what the stock did next. Buy if that average is clearly positive, and sell if clearly negative.",algos.rules.knn
+178,strategy-3.18,Statistical arbitrage,Stocks,"Forecast the return of many stocks, then let an optimizer choose position sizes with the best balance of expected return and risk, with equal dollars bought and sold.",
+179,strategy-3.19,Market making,Stocks,"Offer to buy at the bid (the lower quoted price) and to sell at the ask (the higher one), and earn the difference between them.",
+180,strategy-3.20,Alpha combo,Stocks,Combine a very large number of weak trading signals into one. Give more weight to steady signals and less to jumpy or overlapping ones.,
+181,strategy-4.1,Sector momentum rotation,ETFs,Rank sector funds by their return over the last 6 to 12 months. Buy the strongest ones and hold them for 1 to 3 months.,algos.rules.sector_momentum
+182,strategy-4.1.1,Sector momentum with a moving average,ETFs,"Rank sector funds by momentum (past return). Buy a leader only above its average price of the last 100 to 200 days, and sell a laggard only below its own.",algos.rules.sector_momentum_filtered
+183,strategy-4.1.2,Dual momentum,ETFs,"Buy the strongest sector funds only while the whole market is above its 100 to 200 day average. Otherwise hold something unrelated, such as gold or Treasury bonds.",algos.rules.dual_momentum
+184,strategy-4.2,Alpha rotation,ETFs,"Over about one year, measure the part of each fund's return that market, size and value do not explain. Buy the funds where this extra return is highest.",
+185,strategy-4.3,R-squared,ETFs,Measure how closely each fund follows common market factors. Buy funds that follow them least and have high extra return. Sell funds that follow them most and have low extra return.,
+186,strategy-4.4,ETF mean reversion,ETFs,See where the fund closed between its low and high of the day. Buy funds that closed near the low and sell funds that closed near the high.,algos.rules.etf_mean_reversion
+187,strategy-4.5,Leveraged ETFs,ETFs,Bet against a 2x or 3x fund and its inverse twin on the same index. Put the cash in Treasury bonds. Daily rebalancing tends to wear both funds down.,
+188,strategy-4.6,Multi-asset trend following,ETFs,Keep only funds that rose over the last 6 to 12 months and trade above their 100 to 200 day average. Give more money to strong and calm ones.,algos.rules.multi_asset_trend
+189,strategy-8.1,Moving averages with a noise filter,Currencies,"Smooth the exchange rate with the Hodrick-Prescott filter, which removes small jumps. Buy when the short average of the smooth line is above the long one, and sell when below.",algos.rules.hp_moving_averages
+190,strategy-8.2,Carry trade,Currencies,"Borrow a currency with a low interest rate and hold one with a high interest rate. In practice, buy the currency whose forward price is below today's price.",
+191,strategy-8.2.1,High-minus-low carry,Currencies,"Rank many currencies by interest rate gap. Buy the group with the highest rates and sell the group with the lowest, using contracts of about one month.",
+192,strategy-8.3,Dollar carry trade,Currencies,"Average the interest rate gap between a basket of foreign currencies and the dollar. If foreign rates are higher, buy the whole basket. If lower, sell it.",
+193,strategy-8.4,Momentum and carry combo,Currencies,Run a trend rule and a carry rule together. Choose the split of money that would have given the smallest swings in the past.,
+194,strategy-8.5,Triangular arbitrage,Currencies,"Change currency A into B, B into C, and C back into A at live prices. Trade only when you end with more than you started with.",
+195,strategy-9.1,Roll yield,Commodities,Divide the price of the nearest futures contract by the next one. Buy commodities with the highest ratio and sell those with the lowest.,
+196,strategy-9.2,Hedging pressure,Commodities,Read the weekly CFTC report. Buy commodities where speculators mostly buy and producers mostly sell. Sell where the opposite is true. Hold for about 6 months.,
+197,strategy-9.3,Diversifying with commodities,Commodities,Keep a fixed part of a stock portfolio in commodities and restore that share every month or year. An active version changes the share when the Federal Reserve changes rates.,
+198,strategy-9.4,Commodity value,Commodities,"Divide the price of five years ago by the price today. Buy the third of commodities with the highest ratio, sell the lowest third, and update every month.",algos.rules.commodity_value
+199,strategy-9.5,Skewness premium,Commodities,"Check whether past big moves were mostly drops or jumps, which is called skewness. Buy commodities with more big drops, and sell those with more big jumps.",algos.rules.skewness_premium
+200,strategy-9.6,Pricing models,Commodities,Fit a model where the price is pulled back to a long-term level. Buy futures priced below the model and sell those priced above it.,
+201,strategy-10.1,Hedging with futures,Futures,"If you must buy something later, buy a futures contract now to fix the price. If you must sell later, sell a contract now.",
+202,strategy-10.1.1,Cross-hedging,Futures,"If your asset has no futures contract, use the contract of a similar asset. Choose the size from how closely the two prices moved in the past.",
+203,strategy-10.1.2,Interest rate hedging,Futures,"Protect a bond with interest rate futures. Sell futures if you fear higher rates, and buy if you fear lower ones. Match the size to each side's sensitivity to rates.",
+204,strategy-10.2,Calendar spread,Futures,Buy the nearest contract and sell a later one if you expect scarce supply or strong demand. Do the reverse if you expect plenty of supply or weak demand.,
+205,strategy-10.3,Contrarian trading,Futures,"Each week, compare every futures contract with the average return of all. Buy last week's losers and sell last week's winners, with more money on bigger gaps.",algos.rules.contrarian
+206,strategy-10.3.1,Contrarian trading with volume,Futures,"Keep the half of contracts whose weekly volume grew most, then the half of those where open interest (contracts still open) grew least. Buy last week's losers and sell the winners.",algos.rules.contrarian_volume
+207,strategy-10.4,Trend following,Futures,Buy futures that rose over the past period and sell those that fell. Give each one less money when its price is jumpier.,algos.rules.trend_following
+208,strategy-5.2,Bond bullet,Bonds,"Buy bonds that all mature around the same date. Pick a far date if you expect interest rates to fall, or a near date if you expect them to rise. Spread purchases over time.",
+209,strategy-5.3,Bond barbell,Bonds,"Buy only short-term and long-term bonds, and skip the middle. The long bonds pay more, and the short bonds return cash that you can reinvest if interest rates rise.",
+210,strategy-5.4,Bond ladder,Bonds,"Split your money equally across bonds with evenly spaced maturity dates, for example ten steps. When the shortest bond is close to maturity, sell it and buy a new one at the far end.",
+211,strategy-5.5,Bond immunization,Bonds,"You owe a fixed sum on a known date. Buy two or three bonds whose average duration (price sensitivity to interest rates) matches that date, and rebalance the mix regularly.",
+212,strategy-5.6,Dollar-duration-neutral butterfly,Bonds,"Buy a short-term and a long-term bond, and sell a medium-term bond for the same total money. Choose sizes so that an equal move in all interest rates cancels out.",
+213,strategy-5.7,Fifty-fifty butterfly,Bonds,"Buy a short-term and a long-term bond, and sell a medium-term one. Each bought bond carries exactly half of the sold bond's interest rate sensitivity, so the money amounts do not match.",
+214,strategy-5.8,Regression-weighted butterfly,Bonds,"Buy short-term and long-term bonds, and sell a medium-term one. Past data shows how much more the short side moves, usually more than one to one, and that ratio sets the sizes.",
+215,strategy-5.8.1,Maturity-weighted butterfly,Bonds,"Buy short-term and long-term bonds, and sell a medium-term one. The size ratio is the gap from short to medium maturity divided by the gap from medium to long maturity.",
+216,strategy-5.9,Low-risk bonds,Bonds,"Take company bonds rated AAA to A-, and buy the tenth with the shortest maturities. You can do the same with riskier bonds rated BB+ to B-.",
+217,strategy-5.10,Bond value,Bonds,Estimate the fair extra yield of each bond over a risk-free bond from its credit rating and maturity. Buy the tenth of bonds whose real extra yield is highest compared with that estimate.,
+218,strategy-5.11,Bond carry,Bonds,"For each bond, estimate the return if interest rates stay exactly as they are today. Buy the tenth of bonds with the highest estimate and sell short the tenth with the lowest.",
+219,strategy-5.12,Rolling down the yield curve,Bonds,"Find where yields rise fastest as maturity gets longer. Buy medium-term or long-term bonds there, hold them as they age, sell them before maturity and buy new ones from the steepest part.",
+220,strategy-5.13,Yield curve flattener and steepener,Bonds,"If you expect interest rates to rise, sell short-term bonds and buy long-term bonds of the same issuer. If you expect rates to fall, do the opposite. Match both sides' rate sensitivity.",
+221,strategy-5.14,CDS basis arbitrage,Bonds,"A credit default swap (CDS) is insurance against a bond default. When that insurance costs less than the bond's extra yield over a risk-free rate, buy both the bond and the insurance.",
+222,strategy-5.15,Swap spread arbitrage,Bonds,"Enter a swap that pays you a fixed rate while you pay a floating rate, and sell short a Treasury bond of the same maturity. Reverse both sides if you expect rising floating rates.",
+223,strategy-6.2,Index cash and carry,Indexes,"Work out the fair futures price from the index, interest rates and dividends. If the real futures price is higher, sell futures and buy the index stocks. If it is lower, do the opposite.",
+224,strategy-6.3,Dispersion trading,Indexes,"Sell a straddle (a call plus a put) on an index, and buy straddles on its member stocks. Use options near the current price with about one month left, and hold to expiry.",
+225,strategy-6.3.1,Dispersion trading with fewer stocks,Indexes,"Sell a straddle (a call plus a put) on the index, but buy straddles on only some members. For the S&P 500, choose about 100 stocks with the smallest company-specific risk.",
+226,strategy-6.4,Index ETF arbitrage,Indexes,"Watch two funds tracking the same index, such as SPY and IVV. When one can be sold about 0.2% above the other's buying price, sell it and buy the other. Close when prices meet.",
+227,strategy-6.5,Volatility targeting,Indexes,"Divide your target volatility (size of price swings) by the index's expected volatility. Put that share in the index and the rest in Treasury bonds. Adjust weekly, monthly, or after a large change.",
+228,strategy-7.2,VIX futures basis,Volatility,"Take the nearest VIX future minus the VIX index, and divide by trading days left, at least ten. Sell the future above 0.10 and exit below 0.05. Buy below -0.10 and exit above -0.05.",
+229,strategy-7.3,Volatility carry with VXX and VXZ,Volatility,"VXX holds short-term VIX futures and usually loses value as it renews them. Sell VXX short and buy VXZ, which holds four to seven month futures. Past returns set the hedge size.",
+230,strategy-7.3.1,VXX hedged with VIX futures,Volatility,"Sell the VXX note short, and buy a basket of VIX futures with about four to seven months left. Past returns set the weight of each future. Rebalance monthly or more often.",
+231,strategy-7.4,Volatility risk premium,Volatility,"Compare the VIX at the start of the month with the S&P 500's actual volatility this month. If the VIX is higher, sell S&P 500 straddles (a call plus a put).",
+232,strategy-7.4.1,Volatility risk premium with hedging,Volatility,"Sell a straddle (a call plus a put) on the S&P 500. Then buy the index when it rises and sell it when it falls, so that small moves do not hurt you.",
+233,strategy-7.5,Volatility skew with a long combo,Volatility,Puts below the current price usually cost more than calls equally far above it. Sell the expensive put and buy the cheaper call. This is also a bet that the price will rise.,
+234,strategy-7.6,Variance swaps,Volatility,"A variance swap pays the difference between actual variance (squared volatility) and a level agreed in advance. Buy it if you expect bigger swings than agreed, or sell it if you expect smaller ones.",
+235,strategy-11.2,Equity tranche hedged with an index,Structured credit,"Buy the riskiest slice of a credit pool, which absorbs the first losses and pays the highest premium. Sell a credit index against it, sized by how both react to credit spread changes.",
+236,strategy-11.3,Senior tranche hedged with an index,Structured credit,"Sell a safer slice of a credit pool, which means that you pay a small premium for protection. Buy the credit index, which pays you more. Size it so that small spread changes cancel.",
+237,strategy-11.4,Low tranche hedged with a high tranche,Structured credit,"Buy a risky slice of a credit pool, which pays a high premium. Sell a safer slice of the pool as a hedge, sized by how each one reacts to credit spread changes.",
+238,strategy-11.5,Tranche hedged with a single CDS,Structured credit,"Buy a risky slice of a credit pool. As a hedge, buy default insurance (a CDS) on one company, with a premium lower than the slice pays. Size it by sensitivity to credit spreads.",
+239,strategy-11.6,CDO curve trade,Structured credit,"Trade two maturities of a credit pool slice. If you expect the gap between long and short spreads to shrink, sell the short-term slice and buy the long-term one. Otherwise, do the opposite.",
+240,strategy-11.7,Mortgage-backed securities,Structured credit,"Buy a security that passes on homeowners' mortgage payments, and hedge its interest rate risk with swaps. Use past data to estimate how its price reacts to the five-year swap rate.",
+241,strategy-12.1,Convertible bond arbitrage,Convertible bonds,"Buy a newly issued convertible bond, which can be swapped for shares, and sell short some of those shares. An option model sets the number. Adjust it daily, and hold six to twelve months.",
+242,strategy-12.2,Convertible option-adjusted spread,Convertible bonds,Take two convertible bonds of one company. Compare their extra yields after removing the value of the right to convert into shares. Buy the one with more and sell the one with less.,
+243,strategy-14.1,Inflation swaps,"Inflation, weather, energy","Buy an inflation swap: you pay a fixed rate and receive actual inflation, usually measured by the consumer price index. Sell the swap instead if you expect inflation below the fixed rate.",
+244,strategy-14.2,TIPS and Treasury arbitrage,"Inflation, weather, energy","Sell short a normal Treasury bond. Buy an inflation-protected one (TIPS) of the same maturity, and sell inflation swaps that turn its payments into fixed ones. The package often costs less than the bond.",
+245,strategy-14.3,Weather demand hedge,"Inflation, weather, energy","Weather futures add up daily degrees above or below 65°F. If warm winters hurt your sales, sell heating-degree futures or buy puts on them. If hot summers raise your costs, buy cooling-degree futures.",
+246,strategy-14.4,Spark spread,"Inflation, weather, energy",The spark spread is the electricity price minus the cost of gas burned to make it. Sell electricity futures and buy matching gas futures. The plant's fuel use per megawatt hour sets the ratio.,
+247,strategy-18.2,Bitcoin neural network,Crypto,"Train a neural network on Bitcoin's returns, moving averages, volatility and RSI (a momentum measure), perhaps every 15 minutes. Buy when the top return group is most likely, and sell when the bottom is.",
+248,strategy-18.3,Bitcoin tweet sentiment,Crypto,"Collect tweets that contain chosen keywords, and remove duplicates and filler words. A simple probability model (naive Bayes) learns which words came before rises or falls. Buy or sell Bitcoin on its forecast.",
+249,strategy-19.2,Macro momentum,Global macro,"Rank countries by one-year changes in growth and inflation, trade, interest rates and stock market mood. Buy the stock indexes of the top tenth and sell the bottom tenth. Hold three to six months.",
+250,strategy-19.3,Commodity inflation hedge,Global macro,"Subtract core inflation, which leaves out volatile items, from headline inflation, and divide by headline inflation. Put that share of your portfolio, between 0% and 100%, into a basket of commodities.",
+251,strategy-19.4,Global government bonds,Global macro,"Score countries' government bonds on growth, inflation, default risk, real interest rates, value and price trend. Buy the best-scoring group and sell the worst, usually through country bond funds.",
+252,strategy-19.5,Trading on economic announcements,Global macro,"Put 100% in stocks, through a fund or futures, on days with major announcements such as Federal Reserve rate decisions. On all other days, hold 100% in Treasury bonds.",
