@@ -1,5 +1,14 @@
 # Global macro: 4 strategies
 
+[Home](../README.md) · [All 151 strategies](README.md)
+
+| Number | Strategy | Code |
+|---|---|---|
+| 19.2 | [Macro momentum](#192-macro-momentum) | Card only |
+| 19.3 | [Commodity inflation hedge](#193-commodity-inflation-hedge) | Card only |
+| 19.4 | [Global government bonds](#194-global-government-bonds) | Card only |
+| 19.5 | [Trading on economic announcements](#195-trading-on-economic-announcements) | Card only |
+
 ### 19.2 Macro momentum
 
 Rank countries by one-year changes in growth and inflation, trade, interest rates and stock market mood. Buy the stock indexes of the top tenth and sell the bottom tenth. Hold three to six months.

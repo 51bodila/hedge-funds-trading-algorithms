@@ -1,5 +1,16 @@
 # Commodities: 6 strategies
 
+[Home](../README.md) · [All 151 strategies](README.md)
+
+| Number | Strategy | Code |
+|---|---|---|
+| 9.1 | [Roll yield](#91-roll-yield) | Card only |
+| 9.2 | [Hedging pressure](#92-hedging-pressure) | Card only |
+| 9.3 | [Diversifying with commodities](#93-diversifying-with-commodities) | Card only |
+| 9.4 | [Commodity value](#94-commodity-value) | Yes |
+| 9.5 | [Skewness premium](#95-skewness-premium) | Yes |
+| 9.6 | [Pricing models](#96-pricing-models) | Card only |
+
 ### 9.1 Roll yield
 
 Divide the price of the nearest futures contract by the next one. Buy commodities with the highest ratio and sell those with the lowest.
@@ -32,6 +43,8 @@ Divide the price of five years ago by the price today. Buy the third of commodit
 - **Loses when:** It loses when supply or demand has changed for good.
 - **You need:** daily prices
 - **Code:** `algos/rules.py, commodity_value`
+- **Our test:** crypto -8.2% per year after fees
+- **Try it:** `algo test 9.4 --crypto`
 
 ### 9.5 Skewness premium
 
@@ -41,6 +54,8 @@ Check whether past big moves were mostly drops or jumps, which is called skewnes
 - **Loses when:** It loses when another big drop or jump arrives.
 - **You need:** daily prices
 - **Code:** `algos/rules.py, skewness_premium`
+- **Our test:** crypto +3.5%, US stocks -1.8% per year after fees
+- **Try it:** `algo test 9.5 --crypto`
 
 ### 9.6 Pricing models
 

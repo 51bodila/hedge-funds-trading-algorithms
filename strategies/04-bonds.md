@@ -1,5 +1,25 @@
 # Bonds: 15 strategies
 
+[Home](../README.md) · [All 151 strategies](README.md)
+
+| Number | Strategy | Code |
+|---|---|---|
+| 5.2 | [Bond bullet](#52-bond-bullet) | Card only |
+| 5.3 | [Bond barbell](#53-bond-barbell) | Card only |
+| 5.4 | [Bond ladder](#54-bond-ladder) | Card only |
+| 5.5 | [Bond immunization](#55-bond-immunization) | Card only |
+| 5.6 | [Dollar-duration-neutral butterfly](#56-dollar-duration-neutral-butterfly) | Card only |
+| 5.7 | [Fifty-fifty butterfly](#57-fifty-fifty-butterfly) | Card only |
+| 5.8 | [Regression-weighted butterfly](#58-regression-weighted-butterfly) | Card only |
+| 5.8.1 | [Maturity-weighted butterfly](#581-maturity-weighted-butterfly) | Card only |
+| 5.9 | [Low-risk bonds](#59-low-risk-bonds) | Card only |
+| 5.10 | [Bond value](#510-bond-value) | Card only |
+| 5.11 | [Bond carry](#511-bond-carry) | Card only |
+| 5.12 | [Rolling down the yield curve](#512-rolling-down-the-yield-curve) | Card only |
+| 5.13 | [Yield curve flattener and steepener](#513-yield-curve-flattener-and-steepener) | Card only |
+| 5.14 | [CDS basis arbitrage](#514-cds-basis-arbitrage) | Card only |
+| 5.15 | [Swap spread arbitrage](#515-swap-spread-arbitrage) | Card only |
+
 Some of these contracts are mostly open only to funds and banks. The cards still show how the money is made.
 
 ### 5.2 Bond bullet

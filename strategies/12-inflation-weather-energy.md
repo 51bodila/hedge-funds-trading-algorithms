@@ -1,5 +1,14 @@
 # Inflation, weather, energy: 4 strategies
 
+[Home](../README.md) · [All 151 strategies](README.md)
+
+| Number | Strategy | Code |
+|---|---|---|
+| 14.1 | [Inflation swaps](#141-inflation-swaps) | Card only |
+| 14.2 | [TIPS and Treasury arbitrage](#142-tips-and-treasury-arbitrage) | Card only |
+| 14.3 | [Weather demand hedge](#143-weather-demand-hedge) | Card only |
+| 14.4 | [Spark spread](#144-spark-spread) | Card only |
+
 Some of these contracts are mostly open only to funds and banks. The cards still show how the money is made.
 
 ### 14.1 Inflation swaps

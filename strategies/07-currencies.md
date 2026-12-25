@@ -1,5 +1,16 @@
 # Currencies: 6 strategies
 
+[Home](../README.md) · [All 151 strategies](README.md)
+
+| Number | Strategy | Code |
+|---|---|---|
+| 8.1 | [Moving averages with a noise filter](#81-moving-averages-with-a-noise-filter) | Yes |
+| 8.2 | [Carry trade](#82-carry-trade) | Card only |
+| 8.2.1 | [High-minus-low carry](#821-high-minus-low-carry) | Card only |
+| 8.3 | [Dollar carry trade](#83-dollar-carry-trade) | Card only |
+| 8.4 | [Momentum and carry combo](#84-momentum-and-carry-combo) | Card only |
+| 8.5 | [Triangular arbitrage](#85-triangular-arbitrage) | Card only |
+
 ### 8.1 Moving averages with a noise filter
 
 Smooth the exchange rate with the Hodrick-Prescott filter, which removes small jumps. Buy when the short average of the smooth line is above the long one, and sell when below.
@@ -8,6 +19,8 @@ Smooth the exchange rate with the Hodrick-Prescott filter, which removes small j
 - **Loses when:** It loses when the filter notices a turn too late.
 - **You need:** daily or monthly prices
 - **Code:** `algos/rules.py, hp_moving_averages`
+- **Our test:** crypto +7.9%, US stocks +1.0% per year after fees
+- **Try it:** `algo test 8.1 --crypto`
 
 ### 8.2 Carry trade
 

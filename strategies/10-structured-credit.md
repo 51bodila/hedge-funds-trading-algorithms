@@ -1,5 +1,16 @@
 # Structured credit: 6 strategies
 
+[Home](../README.md) · [All 151 strategies](README.md)
+
+| Number | Strategy | Code |
+|---|---|---|
+| 11.2 | [Equity tranche hedged with an index](#112-equity-tranche-hedged-with-an-index) | Card only |
+| 11.3 | [Senior tranche hedged with an index](#113-senior-tranche-hedged-with-an-index) | Card only |
+| 11.4 | [Low tranche hedged with a high tranche](#114-low-tranche-hedged-with-a-high-tranche) | Card only |
+| 11.5 | [Tranche hedged with a single CDS](#115-tranche-hedged-with-a-single-cds) | Card only |
+| 11.6 | [CDO curve trade](#116-cdo-curve-trade) | Card only |
+| 11.7 | [Mortgage-backed securities](#117-mortgage-backed-securities) | Card only |
+
 Some of these contracts are mostly open only to funds and banks. The cards still show how the money is made.
 
 ### 11.2 Equity tranche hedged with an index

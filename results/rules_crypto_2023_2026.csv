@@ -1,0 +1,23 @@
+rule,name,return_per_year_before_fees,return_per_year_after_fees,sharpe_before_fees,sharpe_after_fees,max_drawdown_after_fees,traded_per_day
+3.1,Price momentum,-0.0247,-0.0527,-0.0134,-0.1516,-0.431,0.0798
+3.4,Low volatility,0.1318,0.1196,0.6629,0.6147,-0.2816,0.0297
+3.8,Pairs trading,0.0083,-0.2134,0.1478,-1.0085,-0.6403,0.6798
+3.9,Mean reversion in one group,-0.1455,-0.3269,-0.2188,-0.846,-0.8083,0.6528
+3.9.1,Mean reversion in several groups,-0.1482,-0.329,-0.293,-0.9886,-0.8078,0.653
+3.11,Single moving average,0.3585,0.184,1.0848,0.6695,-0.4136,0.3769
+3.12,Two moving averages,0.0818,-0.0064,0.4063,0.1206,-0.5212,0.2331
+3.13,Three moving averages,0.0911,-0.0963,0.5106,-0.3604,-0.4299,0.5162
+3.14,Support and resistance,-0.2255,-0.5315,-1.217,-3.7981,-0.9497,1.3751
+3.15,Channel,-0.2174,-0.2696,-0.6678,-0.8994,-0.8456,0.1887
+3.17,Nearest neighbors,-0.1559,-0.3378,-0.8893,-2.2874,-0.8318,0.6646
+4.1,Sector momentum rotation,0.0187,-0.0232,0.2012,0.0396,-0.3282,0.1153
+4.1.1,Sector momentum with a moving average,0.0132,-0.0455,0.1645,-0.1473,-0.248,0.1635
+4.1.2,Dual momentum,0.1658,0.1396,0.5566,0.5132,-0.6252,0.0624
+4.4,ETF mean reversion,-0.0971,-0.4608,-0.3937,-2.9011,-0.9256,1.4107
+4.6,Multi-asset trend following,0.0063,-0.068,0.3585,0.2488,-0.8753,0.2103
+8.1,Moving averages with a noise filter,0.094,0.0794,0.5549,0.4868,-0.2481,0.0368
+9.4,Commodity value,-0.0779,-0.0825,-0.5771,-0.6172,-0.289,0.0139
+9.5,Skewness premium,0.0463,0.0353,0.336,0.2798,-0.3089,0.0288
+10.3,Contrarian trading,-0.1698,-0.3452,-0.207,-0.757,-0.8366,0.6495
+10.3.1,Contrarian trading with volume,-0.3019,-0.4813,-0.3827,-0.9348,-0.9366,0.8122
+10.4,Trend following,0.102,0.0442,0.6891,0.3511,-0.2178,0.1475

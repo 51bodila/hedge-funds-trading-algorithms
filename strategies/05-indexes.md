@@ -1,5 +1,15 @@
 # Indexes: 5 strategies
 
+[Home](../README.md) · [All 151 strategies](README.md)
+
+| Number | Strategy | Code |
+|---|---|---|
+| 6.2 | [Index cash and carry](#62-index-cash-and-carry) | Card only |
+| 6.3 | [Dispersion trading](#63-dispersion-trading) | Card only |
+| 6.3.1 | [Dispersion trading with fewer stocks](#631-dispersion-trading-with-fewer-stocks) | Card only |
+| 6.4 | [Index ETF arbitrage](#64-index-etf-arbitrage) | Card only |
+| 6.5 | [Volatility targeting](#65-volatility-targeting) | Card only |
+
 ### 6.2 Index cash and carry
 
 Work out the fair futures price from the index, interest rates and dividends. If the real futures price is higher, sell futures and buy the index stocks. If it is lower, do the opposite.

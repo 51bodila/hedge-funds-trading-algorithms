@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>What is left after fees</title>
+<link rel="stylesheet" href="style.css">
+<script src="theme.js"></script>
+<script src="data.js"></script>
+<style>
+  .group { margin-top: 24px; font-size: 15px; color: var(--muted); padding-bottom: 8px; border-bottom: 1px solid var(--rule); }
+  .group b { color: var(--ink); font-weight: 600; font-size: 17px; margin-right: 8px; }
+  .row { display: grid; grid-template-columns: 300px minmax(0, 1fr); column-gap: 18px; padding: 10px 0; border-bottom: 1px solid var(--rule); align-items: center; }
+  .row b { display: block; font-size: 15.5px; font-weight: 600; letter-spacing: -0.005em; }
+  .row i { display: block; font-style: normal; font-size: 13px; color: var(--muted); margin-top: 2px; }
+  .bar { position: relative; height: 16px; }
+  .bar u { position: absolute; top: 0; left: 0; height: 16px; border-radius: 0 4px 4px 0; }
+  .bar span { position: absolute; top: -1px; font-size: 13.5px; line-height: 18px; white-space: nowrap; color: var(--muted); }
+  .bar span b { display: inline; font-size: 14.5px; color: var(--ink); margin-right: 6px; }
+</style>
+</head>
+<body>
+<div class="canvas chart" id="picture">
+  <h1>The 10 algorithms that made money after fees</h1>
+  <p class="sub">Out of 123 that we tested: 101 formulas and 22 price rules. Two of them made money in both markets. Returns are per year.</p>
+  <div class="legend">
+    <span><i style="background:var(--accent)"></i>After fees</span>
+    <span><i style="background:var(--soft)"></i>What the fees took</span>
+    <span><i style="background:var(--dot)"></i>Buying everything and holding</span>
+  </div>
+  <div id="rows"></div>
+  <p class="source">One test of the past, and 10 out of 123 can partly be luck. Crypto pays 0.10% per trade and stocks pay 0.05%. Dual momentum and multi-asset trend only buy. The others also short.</p>
+</div>
+<script>
+  const both = new Set(["4.1.2", "8.1"]), max = 0.64, w = v => (Math.max(v, 0) / max * 100) + "%";
+  const pct = v => (v > 0 ? "+" : "") + (v * 100).toFixed(1) + "%";
+  function group(title, sub, rows, hold) {
+    let h = `<div class="group"><b>${title}</b>${sub}</div>`;
+    for (const p of rows.filter(p => p.after > 0).sort((a, b) => b.after - a.after))
+      h += `<div class="row"><div><b>${p.name}</b><i>${p.id.includes(".") ? `Rule ${p.id}, trades` : "From the hedge fund paper, trades"} ${Math.round(p.traded * 100)}% per day${both.has(p.id) ? ", both markets" : ""}</i></div>
+        <div class="bar"><u style="width:${w(p.before)};background:var(--soft)"></u><u style="width:${w(p.after)};background:var(--accent);border-radius:0"></u>
+        <span style="left:calc(${w(Math.max(p.before, p.after))} + 10px)"><b>${pct(p.after)}</b>${pct(p.before)} before fees</span></div></div>`;
+    h += `<div class="row"><div><b>Hold everything</b><i>The same tickers, no trading</i></div><div class="bar"><u style="width:${hold > 0 ? w(hold) : "3px"};background:var(--dot)"></u>
+      <span style="left:calc(${hold > 0 ? w(hold) : "3px"} + 10px)"><b>${pct(hold)}</b></span></div></div>`;
+    return h;
+  }
+  document.getElementById("rows").innerHTML =
+    group("Crypto", "60 coins, January 2023 to November 2026", CRYPTO, HOLD.crypto) +
+    group("US stocks", "505 companies, March 2014 to February 2018", STOCKS, HOLD.stocks);
+</script>
+</body>
+</html>

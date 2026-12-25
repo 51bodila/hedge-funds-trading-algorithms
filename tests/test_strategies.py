@@ -35,3 +35,17 @@ def test_rule_never_sees_the_future(i):
     full, cut = RULES[i](DATA), RULES[i](CUT)
     a, b = full.iloc[:-30].fillna(0).to_numpy(float), cut.fillna(0).to_numpy(float)
     assert abs(a - b).max() < 1e-6
+
+
+def test_command_line(capsys):
+    from algos.cli import find, main
+
+    assert find("42")[0]["id"] == "formula-42"
+    assert find("2.50")[0]["name"] == "Long iron condor"
+    assert find("covered call")[0]["id"] == "strategy-2.2"
+    main(["show", "8.1", "--json"])
+    assert json.loads(capsys.readouterr().out)["our_test"]["crypto"]["after_fees"] > 0
+    main(["option", "2.50", "--price", "100", "--json"])
+    assert json.loads(capsys.readouterr().out)["max_loss"] < 5
+    main(["list"])
+    assert "101" in capsys.readouterr().out

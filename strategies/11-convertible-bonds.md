@@ -1,5 +1,12 @@
 # Convertible bonds: 2 strategies
 
+[Home](../README.md) · [All 151 strategies](README.md)
+
+| Number | Strategy | Code |
+|---|---|---|
+| 12.1 | [Convertible bond arbitrage](#121-convertible-bond-arbitrage) | Card only |
+| 12.2 | [Convertible option-adjusted spread](#122-convertible-option-adjusted-spread) | Card only |
+
 ### 12.1 Convertible bond arbitrage
 
 Buy a newly issued convertible bond, which can be swapped for shares, and sell short some of those shares. An option model sets the number. Adjust it daily, and hold six to twelve months.

@@ -1,0 +1,68 @@
+/* Shared look of the README pictures. */
+@font-face {
+  font-family: "Host Grotesk";
+  src: url("fonts/HostGrotesk-latin.woff2") format("woff2");
+  font-weight: 300 800;
+  font-style: normal;
+}
+
+:root {
+  --bg: #070708;
+  --ink: #F5F5F3;
+  --muted: #9A9CA1;
+  --faint: #2A2B2F;
+  --line: #4A4C51;
+  --accent: #FFB224;
+}
+.light {
+  --bg: #F6F6F4;
+  --ink: #0B0B0C;
+  --muted: #5C5F64;
+  --faint: #DCDCD8;
+  --line: #A9ABAF;
+  --accent: #EE9B00;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  background: var(--bg);
+  font-family: "Host Grotesk", sans-serif;
+  color: var(--ink);
+  -webkit-font-smoothing: antialiased;
+}
+
+.canvas {
+  position: relative;
+  width: 1000px;
+  background: var(--bg);
+}
+
+.label {
+  font-size: 20px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  line-height: 1.25;
+}
+.detail {
+  margin-top: 4px;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.38;
+  color: var(--muted);
+}
+.detail b { font-weight: 500; color: var(--ink); white-space: nowrap; }
+
+/* Charts */
+:root { --zone: rgba(255, 255, 255, 0.06); --rule: rgba(255, 255, 255, 0.09); --dot: #6E7076; --soft: rgba(255, 178, 36, 0.38); --track: rgba(255, 255, 255, 0.075); }
+.light { --zone: rgba(0, 0, 0, 0.05); --rule: rgba(0, 0, 0, 0.1); --dot: #85878C; --soft: rgba(224, 142, 0, 0.36); --track: rgba(0, 0, 0, 0.065); }
+.chart { width: 900px; padding: 40px 44px 30px; }
+h1 { font-size: 27px; font-weight: 600; letter-spacing: -0.022em; line-height: 1.15; }
+.sub { margin-top: 10px; font-size: 16px; line-height: 1.4; color: var(--muted); max-width: 780px; }
+.legend { margin-top: 18px; display: flex; flex-wrap: wrap; gap: 8px 22px; font-size: 14px; color: var(--muted); }
+.legend span { display: inline-flex; align-items: center; gap: 8px; }
+.legend i { width: 18px; height: 12px; }
+.legend i.dot { width: 10px; height: 10px; border-radius: 50%; background: var(--dot); }
+.legend i.block { width: 11px; height: 11px; background: var(--accent); }
+.source { margin-top: 16px; font-size: 13px; line-height: 1.45; color: var(--muted); }
+svg text { font-family: "Host Grotesk", sans-serif; }

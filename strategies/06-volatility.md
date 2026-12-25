@@ -1,5 +1,17 @@
 # Volatility: 7 strategies
 
+[Home](../README.md) · [All 151 strategies](README.md)
+
+| Number | Strategy | Code |
+|---|---|---|
+| 7.2 | [VIX futures basis](#72-vix-futures-basis) | Card only |
+| 7.3 | [Volatility carry with VXX and VXZ](#73-volatility-carry-with-vxx-and-vxz) | Card only |
+| 7.3.1 | [VXX hedged with VIX futures](#731-vxx-hedged-with-vix-futures) | Card only |
+| 7.4 | [Volatility risk premium](#74-volatility-risk-premium) | Card only |
+| 7.4.1 | [Volatility risk premium with hedging](#741-volatility-risk-premium-with-hedging) | Card only |
+| 7.5 | [Volatility skew with a long combo](#75-volatility-skew-with-a-long-combo) | Card only |
+| 7.6 | [Variance swaps](#76-variance-swaps) | Card only |
+
 Some of these contracts are mostly open only to funds and banks. The cards still show how the money is made.
 
 ### 7.2 VIX futures basis

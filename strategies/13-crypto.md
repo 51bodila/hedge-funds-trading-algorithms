@@ -1,5 +1,12 @@
 # Crypto: 2 strategies
 
+[Home](../README.md) · [All 151 strategies](README.md)
+
+| Number | Strategy | Code |
+|---|---|---|
+| 18.2 | [Bitcoin neural network](#182-bitcoin-neural-network) | Card only |
+| 18.3 | [Bitcoin tweet sentiment](#183-bitcoin-tweet-sentiment) | Card only |
+
 ### 18.2 Bitcoin neural network
 
 Train a neural network on Bitcoin's returns, moving averages, volatility and RSI (a momentum measure), perhaps every 15 minutes. Buy when the top return group is most likely, and sell when the bottom is.

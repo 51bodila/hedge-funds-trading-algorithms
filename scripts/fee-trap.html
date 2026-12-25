@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The fee trap</title>
+<link rel="stylesheet" href="style.css">
+<script src="theme.js"></script>
+<style>
+  .canvas { padding: 44px 48px 40px; }
+  h1 { font-size: 26px; }
+  .lede { margin-top: 6px; font-size: 17px; line-height: 1.4; color: var(--muted); }
+  .row { margin-top: 40px; }
+  .head { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 14px; }
+  .who { font-size: 20px; font-weight: 600; letter-spacing: -0.01em; }
+  .who span { font-weight: 400; color: var(--muted); margin-left: 10px; font-size: 17px; letter-spacing: 0; }
+  .amount { font-size: 22px; font-weight: 600; letter-spacing: -0.01em; }
+  svg { display: block; overflow: visible; }
+  .note { font-size: 15px; fill: var(--muted); }
+  .axis { margin-top: 30px; }
+  .axis text { font-size: 16px; fill: var(--muted); }
+  .foot { margin-top: 26px; font-size: 15px; line-height: 1.45; color: var(--muted); }
+</style>
+</head>
+<body>
+<div class="canvas" id="picture">
+  <h1>What fees take from $10,000 in a year</h1>
+  <p class="lede">Every block is money in the account. The faded part goes to the exchange.</p>
+  <div class="row">
+    <div class="head"><div class="who">A typical formula<span>trades 70% of the account every day</span></div><div class="amount">about $2,560 in fees</div></div>
+    <svg id="t1" width="904" height="58"></svg>
+  </div>
+  <div class="row">
+    <div class="head"><div class="who">A slow rule<span>trades 4% of the account every day</span></div><div class="amount">about $130 in fees</div></div>
+    <svg id="t2" width="904" height="30"></svg>
+  </div>
+  <svg class="axis" id="axis" width="904" height="40"></svg>
+  <p class="foot">0.10% per trade, 365 days, the account stays at $10,000. The typical formula is the median of the 101 formulas on 60 coins,<br>January 2023 to November 2026. The slow rule is 8.1, moving averages with a noise filter, on the same coins.</p>
+</div>
+<script>
+  const W = 904, CURSOR = 15, GAP = 8, H = 9, LINE_GAP = 7, end = W - CURSOR - GAP;
+  const css = getComputedStyle(document.documentElement), v = n => css.getPropertyValue(n);
+  function rng(seed) {
+    return () => {
+      seed = (seed + 0x6D2B79F5) | 0;
+      let t = Math.imul(seed ^ (seed >>> 15), 1 | seed);
+      t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+      return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+    };
+  }
+  function track(svg, lost, note) {
+    const cut = end * (1 - lost);
+    let s = "";
+    for (let line = 0; line < 2; line++) {
+      const rand = rng(7 + line * 31);
+      for (let x = 0; x < end;) {
+        const w = Math.round(5 + rand() * 26), to = Math.min(x + w, end), y = line * (H + LINE_GAP);
+        if (x < cut) s += `<rect x="${x}" y="${y}" width="${Math.min(to, cut) - x}" height="${H}" fill="${v("--ink")}"/>`;
+        if (to > cut) s += `<rect x="${Math.max(x, cut)}" y="${y}" width="${to - Math.max(x, cut)}" height="${H}" fill="${v("--faint")}"/>`;
+        x += w + 5;
+      }
+    }
+    s += `<rect x="${W - CURSOR}" y="-3" width="${CURSOR}" height="31" fill="${v("--accent")}"/>`;
+    if (note) s += `<path d="M${cut} -8 V47" stroke="${v("--ink")}" stroke-width="1.5"/><path d="M${cut + 10} 40 H${end}" stroke="${v("--line")}" stroke-width="1.5"/>
+      <text class="note" x="${(cut + 10 + end) / 2}" y="62" text-anchor="middle">${note}</text>`;
+    svg.innerHTML = s;
+  }
+  track(document.getElementById("t1"), 0.2562, "Gone, even if the formula was right");
+  track(document.getElementById("t2"), 0.0134);
+  let a = `<path d="M0 0 H${end}" stroke="${v("--line")}" stroke-width="1.5"/>`;
+  for (const n of [0, 2500, 5000, 7500, 10000]) {
+    const x = end * n / 10000;
+    a += `<path d="M${x} 0 V7" stroke="${v("--line")}" stroke-width="1.5"/><text x="${x}" y="30" text-anchor="${n ? (n === 10000 ? "end" : "middle") : "start"}">$${n.toLocaleString("en-US")}</text>`;
+  }
+  document.getElementById("axis").innerHTML = a;
+</script>
+</body>
+</html>
